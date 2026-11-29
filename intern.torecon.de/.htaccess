@@ -1,2 +1,0 @@
-# PHP-Einstellungen werden via .user.ini gesetzt (PHP-FPM kompatibel).
-# php_value-Direktiven funktionieren nur mit mod_php, nicht mit PHP-FPM.
