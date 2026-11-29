@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>ChargeScope — Smart EV charging cost tracker</title>
-  <meta name="description" content="ChargeScope is the EV charging cost tracker: every figure adds up and shows how it is calculated. Charging losses, correct cost per 100 km, AC/DC, monthly summary. On the App Store.">
+  <meta name="description" content="evChargeScope shows what your EV really saves vs. your own combustion car and the real cost per 100 km, base fee included. Honest, private, brand-neutral.">
 
   <!-- iOS Smart App Banner (Safari auf iPhone zeigt nativen App-Store-Hinweis) -->
   <meta name="apple-itunes-app" content="app-id=6761632018">
@@ -16,12 +16,15 @@
   <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
 
   <!-- Open Graph -->
-  <meta property="og:title" content="ChargeScope — Smart EV charging cost tracker">
-  <meta property="og:description" content="Your smart EV charging cost tracker. Charging loss analysis, correct cost per 100km, configurable dashboard. On the App Store.">
+  <meta property="og:title" content="evChargeScope — What your EV really saves">
+  <meta property="og:description" content="evChargeScope shows what your EV really saves vs. your own combustion car and the real cost per 100 km, base fee included. Honest, private, brand-neutral.">
   <link rel="canonical" href="https://chargescope.ai/">
   <meta property="og:url" content="https://chargescope.ai/">
   <meta property="og:type" content="website">
   <meta property="og:image" content="https://chargescope.ai/icon-512.png">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="evChargeScope — What your EV really saves">
+  <meta name="twitter:description" content="evChargeScope shows what your EV really saves vs. your own combustion car and the real cost per 100 km, base fee included. Honest, private, brand-neutral.">
 
   <style>
     /* ── Design System ─────────────────────────────────────────────────────── */
@@ -361,7 +364,7 @@
     .roadmap-promise p strong { color: var(--accent); font-weight: 700; }
 
     /* ── Platform Cards ─────────────────────────────────────────────────────── */
-    .platform-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 24px; }
+    .platform-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr)); gap: 24px; }
     .platform-card {
       border-radius: var(--radius-xl); padding: 40px 36px;
       border: 1.5px solid var(--border); background: #fff;
@@ -1545,6 +1548,8 @@
         launch_sub:        'Version 4.14 für iPhone und iPad: Solarstrom mit deiner Einspeisevergütung, Tarifvergleich mit dem Preis am Ladetag, Ladeverlust statt 100 % und eine Ladeübersicht mit deinen Spalten – auf dem iPhone auch quer.',
         launch_cta:        'Im App Store laden',
 
+        meta_title:        'eLadung — Was dein E-Auto wirklich spart',
+        meta_description:  'eLadung zeigt, was dein E-Auto gegenüber deinem Verbrenner wirklich spart, und echte Kosten pro 100 km inkl. Grundgebühr. Ehrlich, privat, herstellerneutral.',
         hero_badge:        'Jetzt im App Store',
         hero_h1_a:         'Was dein E-Auto',
         hero_h1_b:         'wirklich spart.',
@@ -1814,6 +1819,8 @@
         launch_sub:        'Version 4.14 for iPhone and iPad: solar power at your feed-in tariff, tariff comparison at the price of the charging day, charging loss instead of 100 % and a session list with your columns – also in landscape on iPhone.',
         launch_cta:        'Open in App Store',
 
+        meta_title:        'evChargeScope — What your EV really saves',
+        meta_description:  'evChargeScope shows what your EV really saves vs. your own combustion car and the real cost per 100 km, base fee included. Honest, private, brand-neutral.',
         hero_badge:        'Available on the App Store',
         hero_h1_a:         'What your EV',
         hero_h1_b:         'really saves.',
@@ -2060,6 +2067,11 @@
       for (const el of document.querySelectorAll('[data-i18n]')) {
         const key = el.dataset.i18n;
         if (dict[key] !== undefined) el.innerHTML = dict[key];
+      }
+      // Meta-/Social-Beschreibung je Sprache (Backlog 197a); statischer Head = EN
+      for (const [sel, key] of [['meta[name="description"]', 'meta_description'], ['meta[property="og:description"]', 'meta_description'], ['meta[name="twitter:description"]', 'meta_description'], ['meta[property="og:title"]', 'meta_title'], ['meta[name="twitter:title"]', 'meta_title']]) {
+        const m = document.querySelector(sel);
+        if (m && dict[key] !== undefined) m.setAttribute('content', dict[key]);
       }
       for (const el of document.querySelectorAll('[data-i18n-aria]')) {
         const key = el.dataset.i18nAria;
