@@ -209,7 +209,7 @@
     .hero h1 span { color: var(--accent); }
     .hero-sub {
       font-size: clamp(18px, 2.5vw, 22px); color: var(--text-secondary);
-      line-height: 1.55; margin-bottom: 48px;
+      line-height: 1.55; margin-bottom: 40px;
       max-width: 580px; margin-left: auto; margin-right: auto;
     }
     .hero-actions {
@@ -291,6 +291,26 @@
     }
     .bar.active { opacity: 1; }
     .bar.medium { opacity: 0.6; }
+
+    /* ── Nutzen zuerst: große Zahl im Hero (Backlog 197a) ── */
+    .hero h1 .hero-h1-plain { color: var(--text); }
+    .hero .savings-preview { margin-top: 8px; margin-bottom: 40px; }
+    .savings-preview .app-preview-body { padding: 28px 24px 24px; text-align: center; }
+    .savings-example {
+      display: inline-block; font-size: 11px; font-weight: 700; letter-spacing: 0.08em;
+      text-transform: uppercase; color: #FFBD2E; border: 1px solid rgba(255,189,46,0.45);
+      background: rgba(255,189,46,0.12); padding: 3px 10px; border-radius: 999px; margin-bottom: 14px;
+    }
+    .savings-big { margin-bottom: 22px; }
+    .savings-big-value {
+      font-size: clamp(48px, 11vw, 84px); font-weight: 800; line-height: 1.05;
+      letter-spacing: -0.04em; color: var(--accent-green);
+    }
+    .savings-big-label { font-size: clamp(15px, 2.2vw, 18px); font-weight: 600; color: rgba(255,255,255,0.85); margin-top: 6px; }
+    .savings-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; text-align: left; }
+    .savings-grid .kpi-value { font-size: clamp(20px, 4.5vw, 26px); }
+    .savings-kpi-hint { font-size: 12px; color: rgba(255,255,255,0.5); margin-top: 4px; }
+    .savings-note { font-size: 12px; line-height: 1.5; color: rgba(255,255,255,0.5); margin-top: 16px; }
 
     /* ── Sections ───────────────────────────────────────────────────────────── */
     .section { padding: 96px 0; }
@@ -703,10 +723,40 @@
         <span data-i18n="hero_badge">Jetzt im App Store</span>
       </div>
       <h1>
-        <span data-i18n="hero_h1_a">Ladekosten</span><br>
-        <span data-i18n="hero_h1_b">clever tracken.</span>
+        <span class="hero-h1-plain" data-i18n="hero_h1_a">Was dein E-Auto</span><br>
+        <span data-i18n="hero_h1_b">wirklich spart.</span>
       </h1>
-      <p class="hero-sub" data-i18n="hero_sub">eLadung ist dein smarter Begleiter für Elektrofahrzeuge. Erfasse Ladevorgänge, analysiere Kosten und vergleiche Tarife — privat, lokal, mit iCloud-Sync zwischen iPhone, iPad und Mac.</p>
+      <p class="hero-sub" data-i18n="hero_sub">Echte Ersparnis gegenüber deinem eigenen Verbrenner, echte Kosten pro 100&nbsp;km – aus deinen Ladungen, mit Grundgebühr und Rechenweg zu jeder Zahl. Ehrlich, privat, herstellerneutral.</p>
+      <!-- Nutzen zuerst (Backlog 197a): große Zahl, Beispielwerte sichtbar als Beispiel gekennzeichnet -->
+      <div class="app-preview savings-preview">
+        <div class="app-preview-titlebar">
+          <div class="titlebar-dot red"></div>
+          <div class="titlebar-dot yellow"></div>
+          <div class="titlebar-dot green"></div>
+          <div class="titlebar-title" data-i18n="preview_title">eLadung — Ersparnis</div>
+        </div>
+        <div class="app-preview-body">
+          <span class="savings-example" data-i18n="sav_example">Beispiel</span>
+          <div class="savings-big">
+            <div class="savings-big-value" data-i18n="sav_big_value">1.240 €</div>
+            <div class="savings-big-label" data-i18n="sav_big_label">gegenüber deinem Verbrenner gespart</div>
+          </div>
+          <div class="savings-grid">
+            <div class="kpi-card accent">
+              <div class="kpi-label" data-i18n="sav_ev_label">E-Auto pro 100&nbsp;km</div>
+              <div class="kpi-value" data-i18n="sav_ev_value">5,90 €</div>
+              <div class="savings-kpi-hint" data-i18n="sav_ev_hint">inkl. Grundgebühr</div>
+            </div>
+            <div class="kpi-card">
+              <div class="kpi-label" data-i18n="sav_ice_label">Verbrenner pro 100&nbsp;km</div>
+              <div class="kpi-value" data-i18n="sav_ice_value">12,25 €</div>
+              <div class="savings-kpi-hint" data-i18n="sav_ice_hint">dein Vergleichsfahrzeug</div>
+            </div>
+          </div>
+          <p class="savings-note" data-i18n="sav_note">Beispielwerte nach rund 19.500 km. In der App rechnet eLadung mit deinen eigenen Ladungen, Tarifen und deinem Vergleichsfahrzeug.</p>
+        </div>
+      </div>
+
       <div class="hero-actions">
         <a href="https://apps.apple.com/app/eladung-go/id6761632018" target="_blank" rel="noopener" class="btn-primary appstore-link">
           <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><rect x="3" y="1" width="10" height="14" rx="2" stroke="currentColor" stroke-width="1.5"/><circle cx="8" cy="12" r="1" fill="currentColor"/></svg>
@@ -718,56 +768,13 @@
         </a>
       </div>
       <div class="hero-pills">
-        <span class="hero-pill" data-i18n="pill_track">⚡ Ladekosten tracken</span>
-        <span class="hero-pill" data-i18n="pill_analyze">📊 Verbrauch analysieren</span>
-        <span class="hero-pill" data-i18n="pill_multi">🚗 Mehrere Fahrzeuge</span>
-        <span class="hero-pill" data-i18n="pill_local">🔒 Alle Daten lokal</span>
-        <span class="hero-pill" data-i18n="pill_free">🆓 Gratis starten</span>
+        <span class="hero-pill" data-i18n="pill_honest">🧾 Rechenweg zu jeder Zahl</span>
+        <span class="hero-pill" data-i18n="pill_private">🔒 Kein Konto, kein Tracking</span>
+        <span class="hero-pill" data-i18n="pill_neutral">🚗 Jede Marke, jeder Anbieter</span>
+        <span class="hero-pill" data-i18n="pill_home">☀️ Zuhause, PV und unterwegs</span>
+        <span class="hero-pill" data-i18n="pill_devices">📱 iPhone, iPad und Mac</span>
       </div>
 
-      <!-- Schematische App-Vorschau -->
-      <div class="app-preview">
-        <div class="app-preview-titlebar">
-          <div class="titlebar-dot red"></div>
-          <div class="titlebar-dot yellow"></div>
-          <div class="titlebar-dot green"></div>
-          <div class="titlebar-title" data-i18n="preview_title">eLadung — Dashboard</div>
-        </div>
-        <div class="app-preview-body">
-          <div class="kpi-grid">
-            <div class="kpi-card accent">
-              <div class="kpi-label" data-i18n="kpi_cost">Kosten gesamt</div>
-              <div class="kpi-value">342<span> €</span></div>
-            </div>
-            <div class="kpi-card">
-              <div class="kpi-label" data-i18n="kpi_charged">Geladen</div>
-              <div class="kpi-value">1.847<span> kWh</span></div>
-            </div>
-            <div class="kpi-card">
-              <div class="kpi-label" data-i18n="kpi_consumption">Verbrauch</div>
-              <div class="kpi-value">18,5<span> kWh/100</span></div>
-            </div>
-            <div class="kpi-card">
-              <div class="kpi-label" data-i18n="kpi_avg">Ø Preis/kWh</div>
-              <div class="kpi-value">0,18<span> €</span></div>
-            </div>
-          </div>
-          <div class="chart-placeholder">
-            <div class="bar" style="height:40%"></div>
-            <div class="bar" style="height:55%"></div>
-            <div class="bar" style="height:70%"></div>
-            <div class="bar medium" style="height:85%"></div>
-            <div class="bar medium" style="height:65%"></div>
-            <div class="bar active" style="height:100%"></div>
-            <div class="bar" style="height:50%"></div>
-            <div class="bar medium" style="height:75%"></div>
-            <div class="bar" style="height:60%"></div>
-            <div class="bar" style="height:45%"></div>
-            <div class="bar medium" style="height:80%"></div>
-            <div class="bar" style="height:55%"></div>
-          </div>
-        </div>
-      </div>
     </div>
   </section>
 
@@ -1539,23 +1546,29 @@
         launch_cta:        'Im App Store laden',
 
         hero_badge:        'Jetzt im App Store',
-        hero_h1_a:         'Ladekosten',
-        hero_h1_b:         'clever tracken.',
-        hero_sub:          'eLadung ist dein smarter Begleiter für Elektrofahrzeuge. Erfasse Ladevorgänge, analysiere Kosten und vergleiche Tarife — privat, lokal, mit iCloud-Sync zwischen iPhone, iPad und Mac.',
+        hero_h1_a:         'Was dein E-Auto',
+        hero_h1_b:         'wirklich spart.',
+        hero_sub:          'Echte Ersparnis gegenüber deinem eigenen Verbrenner, echte Kosten pro 100&nbsp;km – aus deinen Ladungen, mit Grundgebühr und Rechenweg zu jeder Zahl. Ehrlich, privat, herstellerneutral.',
+        pill_honest:       '🧾 Rechenweg zu jeder Zahl',
+        pill_private:      '🔒 Kein Konto, kein Tracking',
+        pill_neutral:      '🚗 Jede Marke, jeder Anbieter',
+        pill_home:         '☀️ Zuhause, PV und unterwegs',
+        pill_devices:      '📱 iPhone, iPad und Mac',
+        preview_title:     'eLadung — Ersparnis',
+        sav_example:       'Beispiel',
+        sav_big_value:     '1.240 €',
+        sav_big_label:     'gegenüber deinem Verbrenner gespart',
+        sav_ev_label:      'E-Auto pro 100&nbsp;km',
+        sav_ev_value:      '5,90 €',
+        sav_ev_hint:       'inkl. Grundgebühr',
+        sav_ice_label:     'Verbrenner pro 100&nbsp;km',
+        sav_ice_value:     '12,25 €',
+        sav_ice_hint:      'dein Vergleichsfahrzeug',
+        sav_note:          'Beispielwerte nach rund 19.500 km. In der App rechnet eLadung mit deinen eigenen Ladungen, Tarifen und deinem Vergleichsfahrzeug.',
         hero_btn_iphone:   'iPhone — App Store',
         hero_btn_mac:      'Mac — App Store',
 
-        pill_track:        '⚡ Ladekosten tracken',
-        pill_analyze:      '📊 Verbrauch analysieren',
-        pill_multi:        '🚗 Mehrere Fahrzeuge',
-        pill_local:        '🔒 Alle Daten lokal',
-        pill_free:         '🆓 Gratis starten',
 
-        preview_title:     'eLadung — Dashboard',
-        kpi_cost:          'Kosten gesamt',
-        kpi_charged:       'Geladen',
-        kpi_consumption:   'Verbrauch',
-        kpi_avg:           'Ø Preis/kWh',
 
         problem_label:     'Warum eLadung?',
         problem_title:     'Du weißt nicht, was dein E-Auto wirklich kostet?',
@@ -1802,23 +1815,29 @@
         launch_cta:        'Open in App Store',
 
         hero_badge:        'Available on the App Store',
-        hero_h1_a:         'Charging costs,',
-        hero_h1_b:         'tracked smart.',
-        hero_sub:          'ChargeScope is your smart companion for electric vehicles. Log charging sessions, analyze costs and compare tariffs — private, local, with iCloud sync between iPhone, iPad and Mac.',
+        hero_h1_a:         'What your EV',
+        hero_h1_b:         'really saves.',
+        hero_sub:          'Real savings compared with your own combustion car, real cost per 100&nbsp;km – from your own charging sessions, base fees included, with the calculation behind every figure. Honest, private, brand-neutral.',
+        pill_honest:       '🧾 Calculation behind every figure',
+        pill_private:      '🔒 No account, no tracking',
+        pill_neutral:      '🚗 Any brand, any provider',
+        pill_home:         '☀️ Home, solar and on the road',
+        pill_devices:      '📱 iPhone, iPad and Mac',
+        preview_title:     'evChargeScope — Savings',
+        sav_example:       'Example',
+        sav_big_value:     '€1,240',
+        sav_big_label:     'saved compared with your combustion car',
+        sav_ev_label:      'EV per 100 km',
+        sav_ev_value:      '€5.90',
+        sav_ev_hint:       'incl. base fee',
+        sav_ice_label:     'Combustion car per 100 km',
+        sav_ice_value:     '€12.25',
+        sav_ice_hint:      'your comparison car',
+        sav_note:          'Example values after about 19,500 km. In the app, evChargeScope uses your own charging sessions, tariffs and comparison car.',
         hero_btn_iphone:   'iPhone — App Store',
         hero_btn_mac:      'Mac — App Store',
 
-        pill_track:        '⚡ Track charging cost',
-        pill_analyze:      '📊 Analyze consumption',
-        pill_multi:        '🚗 Multiple vehicles',
-        pill_local:        '🔒 All data local',
-        pill_free:         '🆓 Start free',
 
-        preview_title:     'ChargeScope — Dashboard',
-        kpi_cost:          'Total cost',
-        kpi_charged:       'Charged',
-        kpi_consumption:   'Consumption',
-        kpi_avg:           'Avg. price/kWh',
 
         problem_label:     'Why ChargeScope?',
         problem_title:     'Don\'t know what your EV really costs?',
