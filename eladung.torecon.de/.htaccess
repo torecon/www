@@ -1,4 +1,4 @@
-# Hinweis 2026-11-29: Der Server (nginx) wertet .htaccess nicht aus. Die Weiterleitung leisten index.html, privacy/index.html und terms/index.html (Meta-Refresh + JS, canonical). Diese Datei bleibt für den Fall eines Apache-Hosts.
+# Hinweis 2026-11-29: Diese 301 greift (live geprüft). Bis zum Upload am 29.11. lag sie offenbar nicht auf dem Server, die alte Seite war online. index.html, privacy/ und terms/ sind nur Rückfall (Meta-Refresh), falls die Regel einmal fehlt.
 # eladung.torecon.de ist seit 2026-11-10 dauerhaft umgezogen nach https://chargescope.ai (einzige Website, Entscheidung Thomas).
 # 301 mit Pfaderhalt: /privacy/, /terms/ usw. bleiben für ASC und alte Links gültig.
 RewriteEngine On
