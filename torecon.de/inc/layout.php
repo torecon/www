@@ -193,9 +193,9 @@ function json_ld_base(): array
                 'founder' => ['@id' => SITE_URL . '/#person'],
                 'address' => [
                     '@type' => 'PostalAddress',
-                    'streetAddress'   => 'Roesgenstr. 22',
-                    'postalCode'      => '53474',
-                    'addressLocality' => 'Ahrweiler',
+                    'streetAddress'   => 'c/o buchimpressum.de GmbH, Königsberger Weg 8',
+                    'postalCode'      => '53859',
+                    'addressLocality' => 'Niederkassel',
                     'addressCountry'  => 'DE',
                 ],
             ],

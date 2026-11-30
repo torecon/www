@@ -16,7 +16,7 @@ page_head(t('imprint_title'), 'Impressum von torecon, Thomas Reinke, App-Entwick
 <section class="section section-tight">
   <div class="wrap narrow legal" lang="de">
     <h2>Angaben gemäß § 5 DDG</h2>
-    <p>Thomas Reinke<br>torecon – App-Entwicklung<br>Roesgenstr. 22<br>53474 Ahrweiler<br>Deutschland</p>
+    <p>Thomas Reinke #526<br>torecon – App-Entwicklung<br>c/o buchimpressum.de GmbH<br>Königsberger Weg 8<br>53859 Niederkassel<br>Deutschland</p>
 
     <h2>Kontakt</h2>
     <p>E-Mail: <a href="mailto:<?= CONTACT_EMAIL ?>"><?= CONTACT_EMAIL ?></a><br>

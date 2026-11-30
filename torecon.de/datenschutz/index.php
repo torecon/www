@@ -21,7 +21,7 @@ page_head(t('privacy_title'), 'Datenschutzerklärung von torecon.de – keine Co
     <p>Diese Website setzt keine Cookies, nutzt kein Tracking und lädt keine Inhalte von Dritten (keine externen Schriften, keine eingebetteten Videos, keine Analyse-Werkzeuge). Personenbezogene Daten verarbeite ich nur, soweit es für den Betrieb der Website und die Beantwortung Ihrer Anfrage nötig ist.</p>
 
     <h2>2. Verantwortlicher</h2>
-    <p>Thomas Reinke, torecon, Roesgenstr. 22, 53474 Ahrweiler, Deutschland<br>
+    <p>Thomas Reinke #526, torecon, c/o buchimpressum.de GmbH, Königsberger Weg 8, 53859 Niederkassel, Deutschland<br>
     E-Mail: <a href="mailto:<?= CONTACT_EMAIL ?>"><?= CONTACT_EMAIL ?></a></p>
 
     <h2>3. Aufruf der Website (Server-Protokolle)</h2>
