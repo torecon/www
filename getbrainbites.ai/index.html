@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>BrainBites AI — KI lernen in 5 Minuten täglich</title>
-  <meta name="description" content="Täglich eine praktische KI-Fähigkeit. LLM, RAG, Prompts, Karriere & mehr. Für Professionals, die keine Zeit für Kurse haben. Kostenlos auf dem iPhone.">
+  <meta name="description" content="Täglich eine praktische KI-Fähigkeit. LLM, RAG, Prompts, Karriere & mehr. Für Professionals, die keine Zeit für Kurse haben. Kostenlos für iPhone und iPad.">
 
   <!-- Favicon -->
   <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
@@ -15,7 +15,7 @@
 
   <!-- Open Graph -->
   <meta property="og:title" content="BrainBites AI — KI lernen in 5 Minuten täglich">
-  <meta property="og:description" content="Täglich eine praktische KI-Fähigkeit für Professionals. Kostenlos für iPhone.">
+  <meta property="og:description" content="Täglich eine praktische KI-Fähigkeit für Professionals. Kostenlos für iPhone und iPad.">
   <meta property="og:url" content="https://getbrainbites.ai">
   <meta property="og:type" content="website">
   <meta property="og:image" content="https://getbrainbites.ai/logo.png">
@@ -394,13 +394,11 @@
     .categories-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 16px; }
     .category-card { background: #fff; border: 1px solid var(--border); border-radius: var(--radius-lg); padding: 24px; display: flex; align-items: flex-start; gap: 16px; box-shadow: var(--shadow-sm); transition: var(--transition); }
     .category-card:hover { box-shadow: var(--shadow); transform: translateY(-2px); }
-    .category-card.premium { border-color: rgba(0,113,227,0.25); background: rgba(0,113,227,0.03); }
     .category-card.coming-soon { opacity: 0.55; border-style: dashed; }
     .category-card.coming-soon:hover { transform: none; box-shadow: var(--shadow-sm); }
     .category-emoji { font-size: 32px; flex-shrink: 0; line-height: 1; margin-top: 2px; }
     .category-info h3 { font-size: 17px; margin-bottom: 6px; }
     .category-info p { font-size: 14px; color: var(--text-secondary); line-height: 1.6; }
-    .premium-badge { display: inline-block; margin-top: 8px; font-size: 11px; font-weight: 600; color: var(--accent); background: rgba(0,113,227,0.1); border-radius: 6px; padding: 2px 8px; }
 
     /* Privacy Promise */
     .privacy-inner { text-align: center; max-width: 680px; }
@@ -410,29 +408,20 @@
     .privacy-detail { font-size: 16px; color: var(--text-secondary); line-height: 1.6; }
 
     /* Pricing */
-    .pricing-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 24px; max-width: 720px; margin: 0 auto; }
-    .pricing-card { background: #fff; border: 1.5px solid var(--border); border-radius: var(--radius-xl); padding: 36px 32px; box-shadow: var(--shadow); }
-    .pricing-card.featured { border-color: var(--accent); box-shadow: 0 0 0 4px rgba(0,113,227,0.08), var(--shadow-lg); }
-    .pricing-plan { font-size: 13px; font-weight: 600; color: var(--text-tertiary); text-transform: uppercase; letter-spacing: 0.06em; margin-bottom: 12px; }
-    .pricing-card.featured .pricing-plan { color: var(--accent); }
-    .pricing-price { font-size: 44px; font-weight: 700; letter-spacing: -0.03em; line-height: 1; margin-bottom: 6px; }
-    .pricing-period { font-size: 14px; color: var(--text-secondary); margin-bottom: 28px; }
-    .pricing-features { list-style: none; margin-bottom: 32px; }
-    .pricing-features li { display: flex; align-items: flex-start; gap: 10px; font-size: 15px; color: var(--text-secondary); padding: 6px 0; border-bottom: 1px solid var(--border); }
-    .pricing-features li:last-child { border-bottom: none; }
-    .pricing-features li::before { content: "✓"; color: #34C759; font-weight: 700; flex-shrink: 0; margin-top: 1px; }
-    .pricing-cta { display: block; text-align: center; width: 100%; background: var(--accent); color: #fff; font-size: 16px; font-weight: 600; padding: 14px; border-radius: var(--radius-xl); transition: var(--transition); }
-    .pricing-cta:hover { background: var(--accent-hover); opacity: 1; }
-    .pricing-cta-secondary { display: block; text-align: center; width: 100%; background: var(--bg-alt); color: var(--text); font-size: 16px; font-weight: 600; padding: 14px; border-radius: var(--radius-xl); transition: var(--transition); }
-    .pricing-cta-secondary:hover { background: #e8e8ed; opacity: 1; }
-    .pricing-note { font-size: 13px; color: var(--text-tertiary); text-align: center; margin-top: 12px; }
-    .pricing-year-hint { display: inline-block; background: #34C759; color: #fff; font-size: 12px; font-weight: 600; border-radius: 6px; padding: 2px 8px; margin-left: 8px; vertical-align: middle; }
 
     /* Download */
     /* ── Roadmap-Section ──────────────────────────────────────────────────── */
     .roadmap-bg { background: var(--bg-alt); }
     .roadmap-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; margin-top: 40px; }
     @media (max-width: 720px) { .roadmap-grid { grid-template-columns: 1fr; } }
+    .start-card { background: #fff; border: 1.5px solid var(--border); border-radius: var(--radius-xl); padding: 36px 32px; box-shadow: var(--shadow); max-width: 560px; margin: 48px auto 0; text-align: left; }
+    .start-features { list-style: none; margin-bottom: 28px; }
+    .start-features li { display: flex; align-items: flex-start; gap: 10px; font-size: 15px; color: var(--text-secondary); padding: 6px 0; border-bottom: 1px solid var(--border); }
+    .start-features li:last-child { border-bottom: none; }
+    .start-features li::before { content: "✓"; color: #34C759; font-weight: 700; flex-shrink: 0; margin-top: 1px; }
+    .start-cta { display: block; text-align: center; width: 100%; background: var(--accent); color: #fff; font-size: 16px; font-weight: 600; padding: 14px; border-radius: var(--radius-xl); transition: var(--transition); }
+    .start-cta:hover { background: var(--accent-hover); opacity: 1; }
+    .start-note { font-size: 13px; color: var(--text-tertiary); text-align: center; margin-top: 12px; }
     .roadmap-card {
       background: #fff;
       border: 1px solid var(--border);
@@ -512,7 +501,6 @@
       .section { padding: 64px 0; }
       .nav-cta { display: none; }
       .nav-link { display: none; }
-      .pricing-grid { grid-template-columns: 1fr; }
     }
     @media (max-width: 380px) {
       .nav-inner { padding: 0 16px; }
@@ -583,7 +571,7 @@
         <a class="nav-link" href="#neu" data-i18n="nav_new">Neu in v1.8</a>
         <a class="nav-link" href="#kategorien" data-i18n="nav_categories">Kategorien</a>
         <a class="nav-link" href="#roadmap" data-i18n="nav_roadmap">Entwicklung</a>
-        <a class="nav-link" href="#preise" data-i18n="nav_pricing">Pläne</a>
+        <a class="nav-link" href="#loslegen" data-i18n="nav_pricing">Loslegen</a>
         <div class="lang-toggle">
           <button class="lang-btn active" data-lang="de">DE</button>
           <button class="lang-btn" data-lang="en">EN</button>
@@ -602,10 +590,10 @@
       <div class="launch-content">
         <div class="launch-pill">
           <span class="launch-pill-dot"></span>
-          <span data-i18n="launch_pill">Version 1.8 ist im App Store verfügbar</span>
+          <span data-i18n="launch_pill">Version 1.9 ist bei Apple in Prüfung</span>
         </div>
         <h2 class="launch-headline" data-i18n="launch_headline">5 Minuten. Eine Idee. <span style="color:#4F7FFF;">Jeden Tag.</span></h2>
-        <p class="launch-sub" data-i18n="launch_sub">Jetzt ein BrainBites auf iPhone und iPad: derselbe Fortschritt mit deiner Apple ID, ohne Konto. Deine Tageslektion bleibt gratis, mit Premium lernst du bis zu 3 Lektionen täglich. Das Jahresabo kannst du 1 Monat gratis testen.</p>
+        <p class="launch-sub" data-i18n="launch_sub">Mit Version 1.9 lernst du am ersten Tag gleich drei Lektionen, lädst Freunde direkt aus der App ein und feierst deine Serie mit einer Karte zum Teilen. BrainBites bleibt kostenlos – finanziert durch Werbung.</p>
         <div class="launch-actions">
           <a class="launch-btn appstore-badge" href="#">
             <svg width="18" height="18" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
@@ -690,8 +678,8 @@
         <div class="feature-item whatsnew-item">
           <div class="feature-icon">⭐</div>
           <div>
-            <h3 data-i18n="new_2_title">Premium auf jedem Gerät</h3>
-            <p data-i18n="new_2_text">Dein Premium gilt auf iPhone und iPad. Hakt der Abgleich mit dem App Store einmal, versuchst du es mit einem Tipp erneut.</p>
+            <h3 data-i18n="new_2_title">Deine Käufe auf jedem Gerät</h3>
+            <p data-i18n="new_2_text">Was du im App Store gekauft hast, gilt auf iPhone und iPad. Hakt der Abgleich einmal, versuchst du es mit einem Tipp erneut.</p>
           </div>
         </div>
         <div class="feature-item whatsnew-item">
@@ -723,7 +711,6 @@
           </div>
         </div>
       </div>
-      <p class="section-sub" data-i18n="new_note" style="margin-top:24px;">Du hast BrainBites schon vor 1.7 genutzt? Karriere und Bildung bleiben für dich bis zum 9. Dezember 2026 kostenlos.</p>
     </div>
   </section>
 
@@ -815,8 +802,8 @@
       <div class="steps-grid">
         <div class="step">
           <div class="step-number">1</div>
-          <h3 data-i18n="step_1_title">Wähle deine Schwerpunkte</h3>
-          <p data-i18n="step_1_text">Beim Start wählst du, was dich interessiert — KI, Karriere, Produktivität oder Leadership.</p>
+          <h3 data-i18n="step_1_title">Wähle dein Thema</h3>
+          <p data-i18n="step_1_text">Beim Start wählst du, was dich interessiert – KI-Praxis, Karriere, Produktivität, Leadership und mehr. Wechseln kannst du jederzeit.</p>
         </div>
         <div class="step">
           <div class="step-number">2</div>
@@ -842,7 +829,7 @@
     <div class="container">
       <span class="section-label" data-i18n="cat_label">Kategorien</span>
       <h2 class="section-headline" data-i18n="cat_headline">Was du lernst.</h2>
-      <p class="section-sub" data-i18n="cat_sub">10 Kategorien — drei kostenlos, sieben mit Premium. Allgemeine KI-Skills plus vier Branchen-Verticals (Bildung, Finanzen, Pflege, Einzelhandel) mit branchenspezifischen Inhalten.</p>
+      <p class="section-sub" data-i18n="cat_sub">10 Kategorien – allgemeine KI-Skills plus vier Branchen (Bildung, Finanzen, Pflege, Einzelhandel) mit Inhalten für deinen Berufsalltag. Du wählst dein Thema und wechselst, wann du willst.</p>
       <div class="categories-grid">
         <div class="category-card">
           <span class="category-emoji">🤖</span>
@@ -865,97 +852,74 @@
             <p data-i18n="cat_4_text">Brain Dumps, Fokus-Techniken, KI als persönlicher Assistent.</p>
           </div>
         </div>
-        <div class="category-card premium">
+        <div class="category-card">
           <span class="category-emoji">📈</span>
           <div class="category-info">
             <h3 data-i18n="cat_3_title">Karriere &amp; KI</h3>
             <p data-i18n="cat_3_text">Deine Positionierung im KI-Zeitalter, Performance-Reviews, LinkedIn-Strategie.</p>
-            <span class="premium-badge" data-i18n="premium_badge">Premium</span>
           </div>
         </div>
-        <div class="category-card premium">
+        <div class="category-card">
           <span class="category-emoji">🎓</span>
           <div class="category-info">
             <h3 data-i18n="cat_5_title">Bildung</h3>
             <p data-i18n="cat_5_text">Für Lehrkräfte, Trainer, Tutoren — KI für Unterrichtsvorbereitung, Bewertung, Eltern-Kommunikation.</p>
-            <span class="premium-badge" data-i18n="premium_badge">Premium</span>
           </div>
         </div>
-        <div class="category-card premium">
+        <div class="category-card">
           <span class="category-emoji">🎯</span>
           <div class="category-info">
             <h3 data-i18n="cat_6_title">Leadership &amp; KI</h3>
             <p data-i18n="cat_6_text">KI-Normen für Teams, Entscheidungsqualität, Führung im Wandel.</p>
-            <span class="premium-badge" data-i18n="premium_badge">Premium</span>
           </div>
         </div>
-        <div class="category-card premium">
+        <div class="category-card">
           <span class="category-emoji">💬</span>
           <div class="category-info">
             <h3 data-i18n="cat_7_title">Kommunikation</h3>
             <p data-i18n="cat_7_text">E-Mails mit KI schreiben, überzeugender präsentieren, besser verhandeln.</p>
-            <span class="premium-badge" data-i18n="premium_badge">Premium</span>
           </div>
         </div>
-        <div class="category-card premium">
+        <div class="category-card">
           <span class="category-emoji">💰</span>
           <div class="category-info">
             <h3 data-i18n="cat_8_title">Finanzbranche</h3>
             <p data-i18n="cat_8_text">Für Banker, Versicherer, Steuerberater — KI für Compliance-Doku, Marktanalyse, Kunden-Korrespondenz.</p>
-            <span class="premium-badge" data-i18n="premium_badge">Premium</span>
           </div>
         </div>
-        <div class="category-card premium">
+        <div class="category-card">
           <span class="category-emoji">🏥</span>
           <div class="category-info">
             <h3 data-i18n="cat_9_title">Pflege</h3>
             <p data-i18n="cat_9_text">Für Pflegekräfte, MFA, Therapeuten — Pflegedokumentation, Übergabe, schwierige Familiengespräche.</p>
-            <span class="premium-badge" data-i18n="premium_badge">Premium</span>
           </div>
         </div>
-        <div class="category-card premium">
+        <div class="category-card">
           <span class="category-emoji">🛍</span>
           <div class="category-info">
             <h3 data-i18n="cat_10_title">Einzelhandel</h3>
             <p data-i18n="cat_10_text">Für Filialleiter, Online-Shop-Betreiber, Marketing — Produktbeschreibungen, Kundensupport, Social Media.</p>
-            <span class="premium-badge" data-i18n="premium_badge">Premium</span>
           </div>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- Pricing -->
-  <section class="section section-alt" id="preise">
+  <!-- Loslegen (ohne Preise, ohne Stufen-Namen) -->
+  <section class="section section-alt" id="loslegen">
     <div class="container" style="text-align:center;">
-      <span class="section-label" data-i18n="price_label">Pläne</span>
-      <h2 class="section-headline section-sub-center" data-i18n="price_headline">Kostenlos starten. Mehr lernen mit Premium.</h2>
-      <div class="pricing-grid" style="margin-top:48px;">
-        <div class="pricing-card">
-          <p class="pricing-plan" data-i18n="price_free_plan">Free</p>
-          <p class="pricing-period" data-i18n="price_free_period">Für immer kostenlos</p>
-          <ul class="pricing-features">
-            <li data-i18n="price_free_1">1 Lektion täglich</li>
-            <li data-i18n="price_free_2">KI-Praxis, KI-Wissen &amp; Produktivität</li>
-            <li data-i18n="price_free_3">Quiz, Streak &amp; 1 Streak-Freeze im Monat</li>
-            <li data-i18n="price_free_4">1 KI-Erklärung pro Tag</li>
-            <li data-i18n="price_free_5">Verlauf der letzten 3 Lektionen</li>
-          </ul>
-          <a class="pricing-cta-secondary appstore-badge" href="#download" data-i18n="price_free_cta">Jetzt kostenlos laden</a>
-        </div>
-        <div class="pricing-card featured">
-          <p class="pricing-plan" data-i18n="price_prem_plan">Premium</p>
-          <p class="pricing-period" data-i18n="price_prem_sub">Alle 10 Kategorien · bis zu 3 Lektionen am Tag</p>
-          <ul class="pricing-features">
-            <li data-i18n="price_prem_1">Bis zu 3 Lektionen am Tag, auch am Wochenende</li>
-            <li data-i18n="price_prem_2">Alle 10 Kategorien</li>
-            <li data-i18n="price_prem_3">Unbegrenzte KI-Erklärungen</li>
-            <li data-i18n="price_prem_4">Verlauf der letzten 50 Lektionen</li>
-            <li data-i18n="price_prem_5">3 Streak-Freezes im Monat &amp; doppelte XP</li>
-          </ul>
-          <a class="pricing-cta appstore-badge" href="#download" data-i18n="price_prem_cta">1 Monat gratis testen</a>
-          <p class="pricing-note" data-i18n="price_prem_note">Monats- oder Jahresabo · 1 Monat gratis beim Jahresabo · Preise im App Store · Jederzeit kündbar · Abrechnung über Apple</p>
-        </div>
+      <span class="section-label" data-i18n="free_label">Loslegen</span>
+      <h2 class="section-headline section-sub-center" data-i18n="free_headline">Kostenlos laden. Sofort loslegen.</h2>
+      <div class="start-card">
+        <ul class="start-features">
+            <li data-i18n="free_1">Am ersten Tag 3 Lektionen, danach jeden Tag eine</li>
+            <li data-i18n="free_2">Ein Thema deiner Wahl – jederzeit wechselbar</li>
+            <li data-i18n="free_3">Deine Aufgabe mit einem Tipp direkt in ChatGPT ausprobieren</li>
+            <li data-i18n="free_4">Quiz, Streak und bis zu 5 KI-Erklärungen am Tag</li>
+            <li data-i18n="free_5">Mit Werbung: Banner oben in Verlauf und Fortschritt, Vollbild nach einer Lektion</li>
+        </ul>
+        <a class="start-cta appstore-badge" href="#download" data-i18n="free_cta">Kostenlos laden</a>
+        <p class="start-note" data-i18n="free_note">Weitere Möglichkeiten und Preise findest du in der App und im App Store.</p>
       </div>
     </div>
   </section>
@@ -970,29 +934,28 @@
       <div class="roadmap-grid">
         <div class="roadmap-card delivered">
           <span class="roadmap-tag" data-i18n="roadmap_done_tag">Bereits geliefert</span>
-          <h3 data-i18n="roadmap_done_title">v1.6 + v1.7</h3>
+          <h3 data-i18n="roadmap_done_title">v1.7 + v1.8</h3>
           <ul>
-            <li data-i18n="rm_done_1">Gratis-Tageslektion aus KI-Praxis, KI-Wissen und Produktivität</li>
-            <li data-i18n="rm_done_2">Premium: bis zu 3 Lektionen am Tag, auch am Wochenende</li>
-            <li data-i18n="rm_done_3">Neue Premium-Seite mit Angeboten aus dem App Store und Testphase beim Jahresabo</li>
-            <li data-i18n="rm_done_4">Bonus-Lektion aus einer Premium-Kategorie am ersten Tag</li>
-            <li data-i18n="rm_done_5">Kontrastreichere Buttons, große Schrift und VoiceOver auf Premium-Seite und Lektions-Karten</li>
-            <li data-i18n="rm_done_6">Native iPad-App mit Seitenleiste</li>
-            <li data-i18n="rm_done_7">Streak-Karten zum Teilen und Quiz-Wiederholung aus dem Verlauf</li>
-            <li data-i18n="rm_done_8">Drei Branchen-Kategorien: Bildung, Pflege, Einzelhandel</li>
+            <li data-i18n="rm_done_1">Ein Fortschritt auf iPhone und iPad – mit deiner Apple ID, ohne Konto</li>
+            <li data-i18n="rm_done_2">Neue Tageslektion nach deiner Ortszeit</li>
+            <li data-i18n="rm_done_3">Native iPad-App mit Seitenleiste, im Hoch- und Querformat</li>
+            <li data-i18n="rm_done_4">Quiz, in dem die richtige Antwort ihren Platz wechselt</li>
+            <li data-i18n="rm_done_5">Alle Texte und Mitteilungen in deiner Sprache, besser bedienbar mit großer Schrift und VoiceOver</li>
+            <li data-i18n="rm_done_6">Streak-Karten zum Teilen und Quiz-Wiederholung aus dem Verlauf</li>
+            <li data-i18n="rm_done_7">Drei Branchen-Kategorien: Bildung, Pflege, Einzelhandel</li>
           </ul>
         </div>
         <div class="roadmap-card coming">
           <span class="roadmap-tag" data-i18n="roadmap_next_tag">Als nächstes</span>
-          <h3 data-i18n="roadmap_next_title">v1.7.1+</h3>
+          <h3 data-i18n="roadmap_next_title">v1.9 und danach</h3>
           <ul>
-            <li data-i18n="rm_next_1">Widget und Onboarding komplett in deiner Sprache</li>
-            <li data-i18n="rm_next_2">Onboarding bei großer Schrift einspaltig und gut lesbar</li>
-            <li data-i18n="rm_next_3">Mehr Kontrast für alle Karten in der App</li>
-            <li data-i18n="rm_next_4">Klarer Hinweis mit „Erneut versuchen“, falls der Kauf-Abgleich hakt</li>
-            <li data-i18n="rm_next_5">iPad: aufgeräumte Navigation im Detailbereich und größere Premium-Schaltfläche</li>
-            <li data-i18n="rm_next_6">Zertifikate als PDF für erreichte Skill-Badges</li>
-            <li data-i18n="rm_next_7">Schöne Link-Vorschau beim Teilen auf Facebook und LinkedIn</li>
+            <li data-i18n="rm_next_1">Freunde einladen, direkt aus der App</li>
+            <li data-i18n="rm_next_2">Feier-Karte für deine Serie – zum Teilen</li>
+            <li data-i18n="rm_next_3">Erklärungen zu jedem Schritt leichter finden</li>
+            <li data-i18n="rm_next_4">Verlauf nach Kategorie filtern</li>
+            <li data-i18n="rm_next_5">Support und Verbesserungsvorschläge direkt aus der App</li>
+            <li data-i18n="rm_next_6">Tägliche Erinnerung in der App abschaltbar</li>
+            <li data-i18n="rm_next_7">Zertifikate als PDF für erreichte Skill-Badges</li>
           </ul>
         </div>
       </div>
@@ -1009,7 +972,7 @@
       <div class="privacy-icon" aria-hidden="true">🔒</div>
       <span class="section-label" data-i18n="privacy_label">Datenschutz</span>
       <p class="privacy-promise" data-i18n="privacy_promise">Kein Konto. Kein Name. <span class="accent">Keine E-Mail.</span></p>
-      <p class="privacy-detail" data-i18n="privacy_detail">Dein Lernfortschritt hängt an einer pseudonymen Kennung, nicht an deinem Namen – ein Konto brauchst du nicht. Mit iCloud verbindet die App deine Geräte derselben Apple ID, ohne deine Apple-ID oder E-Mail-Adresse zu sehen. Käufe wickelt ausschließlich Apple ab – wir sehen keine Zahlungsdaten. <a href="/privacy/">Volle Datenschutzerklärung</a>.</a>.</p>
+      <p class="privacy-detail" data-i18n="privacy_detail">Dein Lernfortschritt hängt an einer pseudonymen Kennung, nicht an deinem Namen – ein Konto brauchst du nicht. Mit iCloud verbindet die App deine Geräte derselben Apple ID, ohne deine Apple-ID oder E-Mail-Adresse zu sehen. Käufe wickelt ausschließlich Apple ab – wir sehen keine Zahlungsdaten. Werbung in der App liefert Google AdMob aus; im EWR, im Vereinigten Königreich und in der Schweiz fragt die App vorher nach deiner Einwilligung. Eine eigene Kennung von dir geben wir nicht an Google weiter. <a href="/privacy/">Volle Datenschutzerklärung</a>.</p>
     </div>
   </section>
 
@@ -1040,7 +1003,7 @@
       </div>
       <div class="imprint-block">
         <h3 data-i18n="imp_contact_title">Kontakt</h3>
-        <p>E-Mail: <a href="mailto:info@torecon.de">info@torecon.de</a></p>
+        <p>E-Mail: <a href="mailto:legal@getbrainbites.ai">legal@getbrainbites.ai</a></p>
       </div>
       <div class="imprint-block">
         <h3 data-i18n="imp_reg_title">Handelsregister</h3>
@@ -1119,6 +1082,10 @@
             <img src="/cross-promo/meisterlich.png" alt="" loading="lazy" width="22" height="22">
             <span>Meisterlich</span>
           </a>
+          <a class="footer-app-pill" href="https://getviolonge.torecon.de" target="_blank" rel="noopener">
+            <img src="/cross-promo/violonge.png" alt="" loading="lazy" width="22" height="22">
+            <span>VioLonge AI</span>
+          </a>
         </div>
       </div>
       <div class="footer-qr">
@@ -1138,13 +1105,13 @@
     // ── Launch Banner dismiss ─────────────────────────────────────────────────
     const launchBanner = document.getElementById('launchBanner');
     const launchClose  = document.getElementById('launchClose');
-    if (localStorage.getItem('bb_launch_v18_dismissed')) {
+    if (localStorage.getItem('bb_launch_v19_dismissed')) {
       launchBanner.style.display = 'none';
     }
     launchClose.addEventListener('click', () => {
       launchBanner.style.animation = 'slideUp 0.3s ease forwards';
       setTimeout(() => { launchBanner.style.display = 'none'; }, 300);
-      localStorage.setItem('bb_launch_v18_dismissed', '1');
+      localStorage.setItem('bb_launch_v19_dismissed', '1');
     });
 
     document.querySelectorAll('.appstore-badge').forEach(a => {
@@ -1192,9 +1159,9 @@
     // ── i18n ──────────────────────────────────────────────────────────────────
     const translations = {
       de: {
-        launch_pill:      'Version 1.8 ist im App Store verfügbar',
+        launch_pill:      'Version 1.9 ist bei Apple in Prüfung',
         launch_headline:  '5 Minuten. Eine Idee. <span style="color:#4F7FFF;">Jeden Tag.</span>',
-        launch_sub:       'Jetzt ein BrainBites auf iPhone und iPad: derselbe Fortschritt mit deiner Apple ID, ohne Konto. Deine Tageslektion bleibt gratis, mit Premium lernst du bis zu 3 Lektionen täglich. Das Jahresabo kannst du 1 Monat gratis testen.',
+        launch_sub:       'Mit Version 1.9 lernst du am ersten Tag gleich drei Lektionen, lädst Freunde direkt aus der App ein und feierst deine Serie mit einer Karte zum Teilen. BrainBites bleibt kostenlos – finanziert durch Werbung.',
         launch_cta:       'Im App Store laden',
         launch_meta:      'Kostenlos · iPhone &amp; iPad · iOS 17+',
         lps_day:          'Heutige Lektion',
@@ -1207,7 +1174,7 @@
         nav_new:          'Neu in v1.8',
         nav_categories:   'Kategorien',
         nav_roadmap:      'Entwicklung',
-        nav_pricing:      'Pläne',
+        nav_pricing:      'Loslegen',
         nav_cta:          'App laden',
         hero_badge:       'Jetzt verfügbar im App Store',
         hero_h1_a:        'Werde smarter —',
@@ -1222,8 +1189,8 @@
         new_sub:          'Version 1.8 bringt deinen Fortschritt auf iPhone und iPad zusammen und macht die Tageslektion verlässlicher.',
         new_1_title:      'Ein Fortschritt auf iPhone und iPad',
         new_1_text:       'Mit derselben Apple ID lernst du auf iPhone und iPad weiter, wo du aufgehört hast – ohne Konto und ohne Login. Lektionen, XP und Streak werden einmal zusammengeführt.',
-        new_2_title:      'Premium auf jedem Gerät',
-        new_2_text:       'Dein Premium gilt auf iPhone und iPad. Hakt der Abgleich mit dem App Store einmal, versuchst du es mit einem Tipp erneut.',
+        new_2_title:      'Deine Käufe auf jedem Gerät',
+        new_2_text:       'Was du im App Store gekauft hast, gilt auf iPhone und iPad. Hakt der Abgleich einmal, versuchst du es mit einem Tipp erneut.',
         new_3_title:      'Dein Tag, deine Uhrzeit',
         new_3_text:       'Die neue Tageslektion kommt nach deiner Ortszeit. Die Zahl am App-Symbol erscheint nur, wenn du eine Erinnerung eingeschaltet hast.',
         new_4_title:      'Sofort startklar',
@@ -1232,7 +1199,6 @@
         new_5_text:       'Auf dem iPad nutzt BrainBites den ganzen Bildschirm: Seitenleiste links, Inhalt daneben, in Hoch- und Querformat.',
         new_6_title:      'In deiner Sprache, für alle bedienbar',
         new_6_text:       'Alle Texte, auch Mitteilungen, erscheinen in deiner Sprache mit richtiger Mehrzahl. Große Schrift und VoiceOver werden besser unterstützt, auch im Onboarding.',
-        new_note:         'Du hast BrainBites schon vor 1.7 genutzt? Karriere und Bildung bleiben für dich bis zum 9. Dezember 2026 kostenlos.',
         prob_label:       'Warum BrainBites AI?',
         prob_headline:    'Die Welt verändert sich schneller als je zuvor.',
         prob_sub:         'KI verändert jeden Beruf. Aber zwischen Meetings, Projekten und Alltag bleibt keine Zeit für Kurse.',
@@ -1260,8 +1226,8 @@
         how_label:        'So geht\'s',
         how_headline:     'In 4 Schritten zum täglichen Skill.',
         how_sub:          'Vom Download zum ersten Aha-Moment in unter 3 Minuten.',
-        step_1_title:     'Wähle deine Schwerpunkte',
-        step_1_text:      'Beim Start wählst du, was dich interessiert — KI, Karriere, Produktivität oder Leadership.',
+        step_1_title:     'Wähle dein Thema',
+        step_1_text:      'Beim Start wählst du, was dich interessiert – KI-Praxis, Karriere, Produktivität, Leadership und mehr. Wechseln kannst du jederzeit.',
         step_2_title:     'Öffne täglich die App',
         step_2_text:      'Eine neue Lektion wartet auf dich — passend zu deinen Zielen, ausgewählt von unserer KI.',
         step_3_title:     'Lerne &amp; wende an',
@@ -1270,7 +1236,7 @@
         step_4_text:      'Nach 30 Tagen hast du 30 neue Fähigkeiten. Nach 90 Tagen bist du eine andere Person.',
         cat_label:        'Kategorien',
         cat_headline:     'Was du lernst.',
-        cat_sub:          '10 Kategorien — drei kostenlos, sieben mit Premium. Allgemeine KI-Skills plus vier Branchen-Verticals (Bildung, Finanzen, Pflege, Einzelhandel) mit branchenspezifischen Inhalten.',
+        cat_sub:          '10 Kategorien – allgemeine KI-Skills plus vier Branchen (Bildung, Finanzen, Pflege, Einzelhandel) mit Inhalten für deinen Berufsalltag. Du wählst dein Thema und wechselst, wann du willst.',
         cat_1_title:      'KI-Praxis',
         cat_1_text:       'Prompts schreiben, ChatGPT für Meetings nutzen, Workflows automatisieren.',
         cat_2_title:      'KI-Wissen',
@@ -1291,56 +1257,44 @@
         cat_9_text:       'Für Pflegekräfte, MFA, Therapeuten — Pflegedokumentation, Übergabe, schwierige Familiengespräche.',
         cat_10_title:     'Einzelhandel',
         cat_10_text:      'Für Filialleiter, Online-Shop-Betreiber, Marketing — Produktbeschreibungen, Kundensupport, Social Media.',
-        premium_badge:    'Premium',
         roadmap_label:    'Permanent weiterentwickelt',
         roadmap_title:    'Eine App, die mit dir wächst.',
         roadmap_sub:      'Wir veröffentlichen regelmäßig Updates — auf User-Feedback, auf Apple-Plattform-Innovationen, auf neue KI-Fähigkeiten. Was bisher kam und was als nächstes ansteht:',
         roadmap_done_tag: 'Bereits geliefert',
-        roadmap_done_title: 'v1.6 + v1.7',
-        rm_done_1:        'Gratis-Tageslektion aus KI-Praxis, KI-Wissen und Produktivität',
-        rm_done_2:        'Premium: bis zu 3 Lektionen am Tag, auch am Wochenende',
-        rm_done_3:        'Neue Premium-Seite mit Angeboten aus dem App Store und Testphase beim Jahresabo',
-        rm_done_4:        'Bonus-Lektion aus einer Premium-Kategorie am ersten Tag',
-        rm_done_5:        'Kontrastreichere Buttons, große Schrift und VoiceOver auf Premium-Seite und Lektions-Karten',
-        rm_done_6:        'Native iPad-App mit Seitenleiste',
-        rm_done_7:        'Streak-Karten zum Teilen und Quiz-Wiederholung aus dem Verlauf',
-        rm_done_8:        'Drei Branchen-Kategorien: Bildung, Pflege, Einzelhandel',
+        roadmap_done_title: 'v1.7 + v1.8',
+        rm_done_1:        'Ein Fortschritt auf iPhone und iPad – mit deiner Apple ID, ohne Konto',
+        rm_done_2:        'Neue Tageslektion nach deiner Ortszeit',
+        rm_done_3:        'Native iPad-App mit Seitenleiste, im Hoch- und Querformat',
+        rm_done_4:        'Quiz, in dem die richtige Antwort ihren Platz wechselt',
+        rm_done_5:        'Alle Texte und Mitteilungen in deiner Sprache, besser bedienbar mit großer Schrift und VoiceOver',
+        rm_done_6:        'Streak-Karten zum Teilen und Quiz-Wiederholung aus dem Verlauf',
+        rm_done_7:        'Drei Branchen-Kategorien: Bildung, Pflege, Einzelhandel',
         roadmap_next_tag: 'Als nächstes',
-        roadmap_next_title: 'v1.7.1+',
-        rm_next_1:        'Widget und Onboarding komplett in deiner Sprache',
-        rm_next_2:        'Onboarding bei großer Schrift einspaltig und gut lesbar',
-        rm_next_3:        'Mehr Kontrast für alle Karten in der App',
-        rm_next_4:        'Klarer Hinweis mit „Erneut versuchen“, falls der Kauf-Abgleich hakt',
-        rm_next_5:        'iPad: aufgeräumte Navigation im Detailbereich und größere Premium-Schaltfläche',
-        rm_next_6:        'Zertifikate als PDF für erreichte Skill-Badges',
-        rm_next_7:        'Schöne Link-Vorschau beim Teilen auf Facebook und LinkedIn',
+        roadmap_next_title: 'v1.9 und danach',
+        rm_next_1:        'Freunde einladen, direkt aus der App',
+        rm_next_2:        'Feier-Karte für deine Serie – zum Teilen',
+        rm_next_3:        'Erklärungen zu jedem Schritt leichter finden',
+        rm_next_4:        'Verlauf nach Kategorie filtern',
+        rm_next_5:        'Support und Verbesserungsvorschläge direkt aus der App',
+        rm_next_6:        'Tägliche Erinnerung in der App abschaltbar',
+        rm_next_7:        'Zertifikate als PDF für erreichte Skill-Badges',
         roadmap_promise:  '<strong>BrainBites AI</strong> ist kein abgeschlossenes Produkt, sondern ein wachsendes. Was du heute bekommst, ist der solide Anfang — und jedes Update macht die App ein Stück besser.',
         privacy_label:    'Datenschutz',
         privacy_promise:  'Kein Konto. Kein Name. <span class="accent">Keine E-Mail.</span>',
-        privacy_detail:   'Dein Lernfortschritt hängt an einer pseudonymen Kennung, nicht an deinem Namen – ein Konto brauchst du nicht. Mit iCloud verbindet die App deine Geräte derselben Apple ID, ohne deine Apple-ID oder E-Mail-Adresse zu sehen. Käufe wickelt ausschließlich Apple ab – wir sehen keine Zahlungsdaten. <a href="/privacy/">Volle Datenschutzerklärung</a>.',
+        privacy_detail:   'Dein Lernfortschritt hängt an einer pseudonymen Kennung, nicht an deinem Namen – ein Konto brauchst du nicht. Mit iCloud verbindet die App deine Geräte derselben Apple ID, ohne deine Apple-ID oder E-Mail-Adresse zu sehen. Käufe wickelt ausschließlich Apple ab – wir sehen keine Zahlungsdaten. Werbung in der App liefert Google AdMob aus; im EWR, im Vereinigten Königreich und in der Schweiz fragt die App vorher nach deiner Einwilligung. Eine eigene Kennung von dir geben wir nicht an Google weiter. <a href="/privacy/">Volle Datenschutzerklärung</a>.',
         modal_title:      'BrainBites AI direkt im App Store',
         modal_sub:        'Du bist auf einem iPhone. Tippe unten und lade die App in Sekunden — kostenlos, keine Anmeldung.',
         modal_cta:        'Im App Store öffnen',
         modal_dismiss:    'Auf der Webseite weiterlesen',
-        price_label:      'Pläne',
-        price_headline:   'Kostenlos starten. Mehr lernen mit Premium.',
-        price_free_plan:  'Free',
-        price_free_period:'Für immer kostenlos',
-        price_free_1:     '1 Lektion täglich',
-        price_free_2:     'KI-Praxis, KI-Wissen &amp; Produktivität',
-        price_free_3:     'Quiz, Streak &amp; 1 Streak-Freeze im Monat',
-        price_free_4:     '1 KI-Erklärung pro Tag',
-        price_free_5:     'Verlauf der letzten 3 Lektionen',
-        price_free_cta:   'Jetzt kostenlos laden',
-        price_prem_plan:  'Premium',
-        price_prem_sub:   'Alle 10 Kategorien · bis zu 3 Lektionen am Tag',
-        price_prem_1:     'Bis zu 3 Lektionen am Tag, auch am Wochenende',
-        price_prem_2:     'Alle 10 Kategorien',
-        price_prem_3:     'Unbegrenzte KI-Erklärungen',
-        price_prem_4:     'Verlauf der letzten 50 Lektionen',
-        price_prem_5:     '3 Streak-Freezes im Monat &amp; doppelte XP',
-        price_prem_cta:   '1 Monat gratis testen',
-        price_prem_note:  'Monats- oder Jahresabo · 1 Monat gratis beim Jahresabo · Preise im App Store · Jederzeit kündbar · Abrechnung über Apple',
+        free_label:       'Loslegen',
+        free_headline:    'Kostenlos laden. Sofort loslegen.',
+        free_1:           'Am ersten Tag 3 Lektionen, danach jeden Tag eine',
+        free_2:           'Ein Thema deiner Wahl – jederzeit wechselbar',
+        free_3:           'Deine Aufgabe mit einem Tipp direkt in ChatGPT ausprobieren',
+        free_4:           'Quiz, Streak und bis zu 5 KI-Erklärungen am Tag',
+        free_5:           'Mit Werbung: Banner oben in Verlauf und Fortschritt, Vollbild nach einer Lektion',
+        free_cta:         'Kostenlos laden',
+        free_note:        'Weitere Möglichkeiten und Preise findest du in der App und im App Store.',
         dl_headline:      'Bereit? Starte heute.',
         dl_sub:           'Kostenlos herunterladen — die erste Lektion wartet bereits auf dich.',
         dl_note:          'Verfügbar für iPhone und iPad · iOS 17+',
@@ -1363,11 +1317,11 @@
         footer_qr_label:  'App direkt laden',
       },
       en: {
-        launch_pill:      'Version 1.8 is available on the App Store',
+        launch_pill:      'Version 1.9 is in review at Apple',
         launch_headline:  '5 minutes. One idea. <span style="color:#4F7FFF;">Every day.</span>',
-        launch_sub:       'One BrainBites on iPhone and iPad: the same progress with your Apple ID, no account needed. Your daily lesson stays free, and Premium lets you learn up to 3 lessons a day. Try the annual plan free for 1 month.',
+        launch_sub:       'With version 1.9 you learn three lessons on your very first day, invite friends right from the app and celebrate your streak with a card to share. BrainBites stays at no cost to you – funded by ads.',
         launch_cta:       'Get it on the App Store',
-        launch_meta:      'Free · iPhone &amp; iPad · iOS 17+',
+        launch_meta:      'No cost · iPhone &amp; iPad · iOS 17+',
         lps_day:          'Today’s lesson',
         lps_1_label:      '🤖 AI Practice',
         lps_1_text:       'Run meetings faster with ChatGPT',
@@ -1378,14 +1332,14 @@
         nav_new:          'New in v1.8',
         nav_categories:   'Categories',
         nav_roadmap:      'Roadmap',
-        nav_pricing:      'Plans',
+        nav_pricing:      'Get started',
         nav_cta:          'Get the App',
         hero_badge:       'Now available on the App Store',
         hero_h1_a:        'Get smarter —',
         hero_h1_b:        '5 minutes a day.',
         hero_sub:         'BrainBites AI delivers a practical AI skill every day that you can apply immediately. No course. No effort. Just results.',
         pill_platform:    'iPhone · iPad · iOS 17+',
-        pill_free:        'Start for free',
+        pill_free:        'Start at no cost',
         pill_time:        '5 minutes daily',
         pill_lang:        'DE · EN · PT-BR · UA',
         new_label:        'NEW in Version 1.8',
@@ -1393,8 +1347,8 @@
         new_sub:          'Version 1.8 brings your progress together on iPhone and iPad and makes your daily lesson more reliable.',
         new_1_title:      'One progress on iPhone and iPad',
         new_1_text:       'With the same Apple ID you pick up on iPhone and iPad where you left off – no account, no login. Lessons, XP and streak are merged once.',
-        new_2_title:      'Premium on every device',
-        new_2_text:       'Your Premium works on iPhone and iPad. If the App Store check ever gets stuck, one tap tries again.',
+        new_2_title:      'Your purchases on every device',
+        new_2_text:       'What you bought on the App Store works on iPhone and iPad. If the check ever gets stuck, one tap tries again.',
         new_3_title:      'Your day, your time',
         new_3_text:       'Your new daily lesson follows your local time. The number on the app icon only shows when you have turned on a reminder.',
         new_4_title:      'Ready right away',
@@ -1403,7 +1357,6 @@
         new_5_text:       'On iPad, BrainBites uses the whole screen: sidebar on the left, content next to it, in portrait and landscape.',
         new_6_title:      'In your language, usable for everyone',
         new_6_text:       'All texts, notifications included, appear in your language with correct plurals. Large text and VoiceOver are better supported, onboarding included.',
-        new_note:         'Used BrainBites before 1.7? Career and Education stay free for you until December 9, 2026.',
         prob_label:       'Why BrainBites AI?',
         prob_headline:    'The world is changing faster than ever.',
         prob_sub:         'AI is transforming every profession. But between meetings, projects, and daily life, there\'s no time for courses.',
@@ -1431,8 +1384,8 @@
         how_label:        'How it works',
         how_headline:     '4 steps to your daily skill.',
         how_sub:          'From download to your first insight in under 3 minutes.',
-        step_1_title:     'Choose your focus areas',
-        step_1_text:      'At launch, you select what interests you — AI, career, productivity or leadership.',
+        step_1_title:     'Choose your topic',
+        step_1_text:      'At launch, you pick what interests you — AI practice, career, productivity, leadership and more. You can switch anytime.',
         step_2_title:     'Open the app daily',
         step_2_text:      'A new lesson waits for you — tailored to your goals, selected by our AI.',
         step_3_title:     'Learn &amp; apply',
@@ -1441,7 +1394,7 @@
         step_4_text:      'After 30 days you have 30 new skills. After 90 days you\'re a different person.',
         cat_label:        'Categories',
         cat_headline:     'What you learn.',
-        cat_sub:          '10 categories — three free, seven with Premium. General AI skills plus four industry verticals (Education, Finance, Healthcare, Retail) with industry-specific content.',
+        cat_sub:          '10 categories — general AI skills plus four industries (Education, Finance, Healthcare, Retail) with content for your working day. You pick your topic and switch whenever you like.',
         cat_1_title:      'AI in Practice',
         cat_1_text:       'Write prompts, use ChatGPT for meetings, automate workflows.',
         cat_2_title:      'AI Knowledge',
@@ -1462,58 +1415,46 @@
         cat_9_text:       'For nurses, medical assistants, therapists — care documentation, shift handover, difficult family conversations.',
         cat_10_title:     'Retail',
         cat_10_text:      'For store managers, online-shop operators, marketing — product descriptions, customer support, social media.',
-        premium_badge:    'Premium',
         roadmap_label:    'Continuously evolving',
         roadmap_title:    'An app that grows with you.',
         roadmap_sub:      'We ship updates regularly — based on user feedback, on Apple platform innovations, on new AI capabilities. What\'s shipped and what\'s next:',
         roadmap_done_tag: 'Already shipped',
-        roadmap_done_title: 'v1.6 + v1.7',
-        rm_done_1:        'Free daily lesson from AI Practice, AI Knowledge and Productivity',
-        rm_done_2:        'Premium: up to 3 lessons a day, weekends included',
-        rm_done_3:        'New Premium page with offers from the App Store and a free trial on the annual plan',
-        rm_done_4:        'Day-one bonus lesson from a Premium category',
-        rm_done_5:        'Higher-contrast buttons, large text and VoiceOver on the Premium page and lesson cards',
-        rm_done_6:        'Native iPad app with sidebar',
-        rm_done_7:        'Shareable streak cards and quiz replay from your history',
-        rm_done_8:        'Three industry categories: Education, Healthcare, Retail',
+        roadmap_done_title: 'v1.7 + v1.8',
+        rm_done_1:        'One progress on iPhone and iPad – with your Apple ID, no account',
+        rm_done_2:        'New daily lesson on your local time',
+        rm_done_3:        'Native iPad app with sidebar, in portrait and landscape',
+        rm_done_4:        'Quiz where the correct answer changes its place',
+        rm_done_5:        'All texts and notifications in your language, easier to use with large text and VoiceOver',
+        rm_done_6:        'Shareable streak cards and quiz replay from your history',
+        rm_done_7:        'Three industry categories: Education, Healthcare, Retail',
         roadmap_next_tag: 'Up next',
-        roadmap_next_title: 'v1.7.1+',
-        rm_next_1:        'Widget and onboarding fully in your language',
-        rm_next_2:        'Single-column onboarding at large text sizes',
-        rm_next_3:        'More contrast for every card in the app',
-        rm_next_4:        'A clear notice with “Try again” if purchase sync fails',
-        rm_next_5:        'iPad: cleaner navigation in the detail pane and a larger Premium button',
-        rm_next_6:        'PDF certificates for earned skill badges',
-        rm_next_7:        'Rich link previews when sharing on Facebook and LinkedIn',
+        roadmap_next_title: 'v1.9 and beyond',
+        rm_next_1:        'Invite friends right from the app',
+        rm_next_2:        'A celebration card for your streak – ready to share',
+        rm_next_3:        'Explanations for every step, easier to find',
+        rm_next_4:        'Filter your history by category',
+        rm_next_5:        'Support and improvement ideas right from the app',
+        rm_next_6:        'Turn off the daily reminder inside the app',
+        rm_next_7:        'PDF certificates for earned skill badges',
         roadmap_promise:  '<strong>BrainBites AI</strong> isn\'t a finished product, it\'s a growing one. What you get today is the solid start — and every update makes the app a little better.',
         privacy_label:    'Privacy',
         privacy_promise:  'No account. No name. <span class="accent">No email.</span>',
-        privacy_detail:   'Your learning progress is tied to a pseudonymous ID, not to your name – no account needed. With iCloud, the app links your devices with the same Apple ID without seeing your Apple ID or email address. Purchases are handled entirely by Apple – we never see payment details. <a href="/privacy/">Full privacy policy</a>.',
+        privacy_detail:   'Your learning progress is tied to a pseudonymous ID, not to your name – no account needed. With iCloud, the app links your devices with the same Apple ID without seeing your Apple ID or email address. Purchases are handled entirely by Apple – we never see payment details. Ads in the app are served by Google AdMob; in the EEA, the UK and Switzerland the app asks for your consent first. We do not pass any identifier of our own about you to Google. <a href="/privacy/">Full privacy policy</a>.',
         modal_title:      'BrainBites AI — straight from the App Store',
-        modal_sub:        'You\'re on iPhone. Tap below and download the app in seconds — free, no signup.',
+        modal_sub:        'You\'re on iPhone. Tap below and get the app in seconds — no cost, no signup.',
         modal_cta:        'Open App Store',
         modal_dismiss:    'Continue reading on the website',
-        price_label:      'Plans',
-        price_headline:   'Start free. Learn more with Premium.',
-        price_free_plan:  'Free',
-        price_free_period:'Free forever',
-        price_free_1:     '1 lesson per day',
-        price_free_2:     'AI Practice, AI Knowledge &amp; Productivity',
-        price_free_3:     'Quiz, streak &amp; 1 streak freeze per month',
-        price_free_4:     '1 AI explanation per day',
-        price_free_5:     'History of your last 3 lessons',
-        price_free_cta:   'Download for free',
-        price_prem_plan:  'Premium',
-        price_prem_sub:   'All 10 categories · up to 3 lessons a day',
-        price_prem_1:     'Up to 3 lessons a day, weekends included',
-        price_prem_2:     'All 10 categories',
-        price_prem_3:     'Unlimited AI explanations',
-        price_prem_4:     'History of your last 50 lessons',
-        price_prem_5:     '3 streak freezes per month &amp; double XP',
-        price_prem_cta:   'Try free for 1 month',
-        price_prem_note:  'Monthly or annual plan · 1 month free with the annual plan · Prices in the App Store · Cancel anytime · Billed by Apple',
+        free_label:       'Get started',
+        free_headline:    'Get it at no cost. Start today.',
+        free_1:           '3 lessons on your first day, then one every day',
+        free_2:           'One topic of your choice – switch anytime',
+        free_3:           'Try your task in ChatGPT with a single tap',
+        free_4:           'Quiz, streak and up to 5 AI explanations a day',
+        free_5:           'With ads: a banner at the top of History and Progress, a full-screen ad after a lesson',
+        free_cta:         'Download at no cost',
+        free_note:        'More options and prices are in the app and on the App Store.',
         dl_headline:      'Ready? Start today.',
-        dl_sub:           'Download for free — your first lesson is already waiting.',
+        dl_sub:           'Download at no cost — your first lesson is already waiting.',
         dl_note:          'Available for iPhone and iPad · iOS 17+',
         imp_title:        'Legal Notice (Impressum)',
         imp_legal_title:  'Information according to § 5 TMG',
@@ -1534,9 +1475,9 @@
         footer_qr_label:  'Download app directly',
       },
       pt: {
-        launch_pill:      'A versão 1.8 já está na App Store',
+        launch_pill:      'A versão 1.9 está em análise na Apple',
         launch_headline:  '5 minutos. Uma ideia. <span style="color:#4F7FFF;">Todo dia.</span>',
-        launch_sub:       'Um só BrainBites no iPhone e no iPad: o mesmo progresso com seu ID Apple, sem conta. Sua lição diária continua grátis, e com o Premium você aprende até 3 lições por dia. Plano anual: 1 mês grátis para testar.',
+        launch_sub:       'Com a versão 1.9, você faz três lições já no primeiro dia, convida amigos direto do app e comemora sua sequência com um cartão para compartilhar. O BrainBites continua grátis – financiado por anúncios.',
         launch_cta:       'Baixar na App Store',
         launch_meta:      'Grátis · iPhone &amp; iPad · iOS 17+',
         lps_day:          'Lição de hoje',
@@ -1549,7 +1490,7 @@
         nav_new:          'Novo na v1.8',
         nav_categories:   'Categorias',
         nav_roadmap:      'Roadmap',
-        nav_pricing:      'Planos',
+        nav_pricing:      'Comece',
         nav_cta:          'Baixar App',
         hero_badge:       'Disponível agora na App Store',
         hero_h1_a:        'Fique mais inteligente —',
@@ -1564,8 +1505,8 @@
         new_sub:          'A versão 1.8 junta seu progresso no iPhone e no iPad e deixa sua lição diária mais confiável.',
         new_1_title:      'Um progresso no iPhone e no iPad',
         new_1_text:       'Com o mesmo ID Apple você continua no iPhone e no iPad de onde parou – sem conta e sem login. Lições, XP e streak são unidos uma única vez.',
-        new_2_title:      'Premium em todos os aparelhos',
-        new_2_text:       'Seu Premium vale no iPhone e no iPad. Se a verificação com a App Store travar, basta um toque para tentar de novo.',
+        new_2_title:      'Suas compras em todos os aparelhos',
+        new_2_text:       'O que você comprou na App Store vale no iPhone e no iPad. Se a verificação travar, basta um toque para tentar de novo.',
         new_3_title:      'Seu dia, seu horário',
         new_3_text:       'A nova lição do dia segue o seu horário local. O número no ícone do app só aparece se você ativou um lembrete.',
         new_4_title:      'Pronto na hora',
@@ -1574,7 +1515,6 @@
         new_5_text:       'No iPad, o BrainBites usa a tela inteira: barra lateral à esquerda e o conteúdo ao lado, na vertical e na horizontal.',
         new_6_title:      'No seu idioma, acessível para todos',
         new_6_text:       'Todos os textos, inclusive as notificações, aparecem no seu idioma com o plural correto. Texto grande e VoiceOver têm suporte melhor, inclusive no onboarding.',
-        new_note:         'Você já usava o BrainBites antes da 1.7? Carreira e Educação continuam grátis para você até 9 de dezembro de 2026.',
         prob_label:       'Por que BrainBites AI?',
         prob_headline:    'O mundo está mudando mais rápido do que nunca.',
         prob_sub:         'A IA está transformando todas as profissões. Mas entre reuniões, projetos e rotina, não há tempo para cursos.',
@@ -1602,8 +1542,8 @@
         how_label:        'Como funciona',
         how_headline:     '4 passos para sua habilidade diária.',
         how_sub:          'Do download ao primeiro insight em menos de 3 minutos.',
-        step_1_title:     'Escolha seus focos',
-        step_1_text:      'Na primeira abertura, você seleciona o que te interessa — IA, carreira, produtividade ou liderança.',
+        step_1_title:     'Escolha seu tema',
+        step_1_text:      'Na primeira abertura, você escolhe o que te interessa — prática de IA, carreira, produtividade, liderança e mais. Dá para trocar quando quiser.',
         step_2_title:     'Abra o app diariamente',
         step_2_text:      'Uma nova lição espera por você — adaptada aos seus objetivos, selecionada pela nossa IA.',
         step_3_title:     'Aprenda &amp; aplique',
@@ -1612,7 +1552,7 @@
         step_4_text:      'Após 30 dias você tem 30 novas habilidades. Após 90 dias você é uma pessoa diferente.',
         cat_label:        'Categorias',
         cat_headline:     'O que você aprende.',
-        cat_sub:          '10 categorias — três grátis, sete com Premium. Habilidades gerais de IA mais quatro verticais (Educação, Finanças, Saúde, Varejo) com conteúdo específico do setor.',
+        cat_sub:          '10 categorias — habilidades gerais de IA mais quatro setores (Educação, Finanças, Saúde, Varejo) com conteúdo para o seu dia a dia profissional. Você escolhe seu tema e troca quando quiser.',
         cat_1_title:      'IA na Prática',
         cat_1_text:       'Escreva prompts, use ChatGPT para reuniões, automatize fluxos de trabalho.',
         cat_2_title:      'Conhecimento em IA',
@@ -1633,56 +1573,44 @@
         cat_9_text:       'Para enfermeiros, técnicos, terapeutas — documentação de cuidados, passagem de plantão, conversas difíceis com famílias.',
         cat_10_title:     'Varejo',
         cat_10_text:      'Para gerentes de loja, operadores de e-commerce, marketing — descrições de produtos, atendimento ao cliente, redes sociais.',
-        premium_badge:    'Premium',
         roadmap_label:    'Em desenvolvimento contínuo',
         roadmap_title:    'Um app que cresce com você.',
         roadmap_sub:      'Lançamos atualizações regularmente — baseadas em feedback dos usuários, em inovações da plataforma Apple, em novas capacidades de IA. O que já chegou e o que vem por aí:',
         roadmap_done_tag: 'Já entregue',
-        roadmap_done_title: 'v1.6 + v1.7',
-        rm_done_1:        'Lição diária grátis de IA na Prática, Conhecimento em IA e Produtividade',
-        rm_done_2:        'Premium: até 3 lições por dia, inclusive no fim de semana',
-        rm_done_3:        'Nova página Premium com ofertas da App Store e período de teste no plano anual',
-        rm_done_4:        'Lição bônus de uma categoria Premium no primeiro dia',
-        rm_done_5:        'Botões com mais contraste, textos grandes e VoiceOver na página Premium e nos cartões de lição',
-        rm_done_6:        'App nativo para iPad com barra lateral',
-        rm_done_7:        'Cards de sequência para compartilhar e quiz repetido a partir do histórico',
-        rm_done_8:        'Três categorias de setor: Educação, Saúde, Varejo',
+        roadmap_done_title: 'v1.7 + v1.8',
+        rm_done_1:        'Um só progresso no iPhone e no iPad – com seu ID Apple, sem conta',
+        rm_done_2:        'Nova lição do dia no seu horário local',
+        rm_done_3:        'App nativo para iPad com barra lateral, na vertical e na horizontal',
+        rm_done_4:        'Quiz em que a resposta certa muda de lugar',
+        rm_done_5:        'Todos os textos e notificações no seu idioma, mais fácil de usar com texto grande e VoiceOver',
+        rm_done_6:        'Cards de sequência para compartilhar e quiz repetido a partir do histórico',
+        rm_done_7:        'Três categorias de setor: Educação, Saúde, Varejo',
         roadmap_next_tag: 'A seguir',
-        roadmap_next_title: 'v1.7.1+',
-        rm_next_1:        'Widget e onboarding totalmente no seu idioma',
-        rm_next_2:        'Onboarding em uma coluna com textos grandes',
-        rm_next_3:        'Mais contraste em todos os cartões do app',
-        rm_next_4:        'Aviso claro com “Tentar de novo” se a sincronização da compra falhar',
-        rm_next_5:        'iPad: navegação mais limpa no painel de detalhes e botão Premium maior',
-        rm_next_6:        'Certificados em PDF para selos de habilidade conquistados',
-        rm_next_7:        'Pré-visualização de link ao compartilhar no Facebook e no LinkedIn',
+        roadmap_next_title: 'v1.9 e depois',
+        rm_next_1:        'Convidar amigos direto do app',
+        rm_next_2:        'Cartão de comemoração da sua sequência – para compartilhar',
+        rm_next_3:        'Explicações de cada passo mais fáceis de encontrar',
+        rm_next_4:        'Filtrar o histórico por categoria',
+        rm_next_5:        'Suporte e sugestões de melhoria direto do app',
+        rm_next_6:        'Lembrete diário que você desliga no próprio app',
+        rm_next_7:        'Certificados em PDF para selos de habilidade conquistados',
         roadmap_promise:  '<strong>BrainBites AI</strong> não é um produto pronto, é um produto que cresce. O que você tem hoje é o começo sólido — e cada atualização deixa o app um pouco melhor.',
         privacy_label:    'Privacidade',
         privacy_promise:  'Sem conta. Sem nome. <span class="accent">Sem e-mail.</span>',
-        privacy_detail:   'Seu progresso fica ligado a um ID pseudônimo, não ao seu nome – você não precisa de conta. Com o iCloud, o app conecta seus aparelhos com o mesmo ID Apple sem ver seu ID Apple nem seu e-mail. As compras são feitas inteiramente pela Apple – nunca vemos dados de pagamento. <a href="/privacy/">Política de privacidade completa</a>.',
+        privacy_detail:   'Seu progresso fica ligado a um ID pseudônimo, não ao seu nome – você não precisa de conta. Com o iCloud, o app conecta seus aparelhos com o mesmo ID Apple sem ver seu ID Apple nem seu e-mail. As compras são feitas inteiramente pela Apple – nunca vemos dados de pagamento. Os anúncios no app são fornecidos pelo Google AdMob; no EEE, no Reino Unido e na Suíça, o app pede seu consentimento antes. Não repassamos ao Google nenhum identificador próprio sobre você. <a href="/privacy/">Política de privacidade completa</a>.',
         modal_title:      'BrainBites AI direto na App Store',
         modal_sub:        'Você está em um iPhone. Toque abaixo e baixe o app em segundos — grátis, sem cadastro.',
         modal_cta:        'Abrir App Store',
         modal_dismiss:    'Continuar lendo no site',
-        price_label:      'Planos',
-        price_headline:   'Comece grátis. Aprenda mais com Premium.',
-        price_free_plan:  'Free',
-        price_free_period:'Sempre grátis',
-        price_free_1:     '1 lição diária',
-        price_free_2:     'IA na Prática, Conhecimento em IA &amp; Produtividade',
-        price_free_3:     'Quiz, sequência &amp; 1 Streak Freeze por mês',
-        price_free_4:     '1 explicação de IA por dia',
-        price_free_5:     'Histórico das últimas 3 lições',
-        price_free_cta:   'Baixar grátis',
-        price_prem_plan:  'Premium',
-        price_prem_sub:   'Todas as 10 categorias · até 3 lições por dia',
-        price_prem_1:     'Até 3 lições por dia, inclusive no fim de semana',
-        price_prem_2:     'Todas as 10 categorias',
-        price_prem_3:     'Explicações de IA ilimitadas',
-        price_prem_4:     'Histórico das últimas 50 lições',
-        price_prem_5:     '3 Streak Freezes por mês &amp; XP em dobro',
-        price_prem_cta:   'Teste grátis por 1 mês',
-        price_prem_note:  'Plano mensal ou anual · 1 mês grátis no plano anual · Preços na App Store · Cancele quando quiser · Cobrado pela Apple',
+        free_label:       'Comece',
+        free_headline:    'Baixe grátis. Comece agora.',
+        free_1:           '3 lições no primeiro dia, depois uma por dia',
+        free_2:           'Um tema à sua escolha – troque quando quiser',
+        free_3:           'Experimente sua tarefa no ChatGPT com um toque',
+        free_4:           'Quiz, sequência e até 5 explicações de IA por dia',
+        free_5:           'Com anúncios: banner no topo do Histórico e do Progresso, anúncio em tela cheia após uma lição',
+        free_cta:         'Baixar grátis',
+        free_note:        'Outras opções e preços estão no app e na App Store.',
         dl_headline:      'Pronto? Comece hoje.',
         dl_sub:           'Baixe grátis — sua primeira lição já está esperando.',
         dl_note:          'Disponível para iPhone e iPad · iOS 17+',
@@ -1709,9 +1637,9 @@
         nav_new:          'Нове у v1.8',
         nav_categories:   'Категорії',
         nav_roadmap:      'Розвиток',
-        launch_pill:      'Версія 1.8 уже в App Store',
+        launch_pill:      'Версія 1.9 на перевірці в Apple',
         launch_headline:  '5 хвилин. Одна ідея. <span style="color:#4F7FFF;">Щодня.</span>',
-        launch_sub:       'Один BrainBites на iPhone і iPad: той самий прогрес з твоїм Apple ID, без акаунта. Щоденний урок – безкоштовно, а з Premium ти вчишся до 3 уроків на день. Річна підписка – 1 місяць безкоштовно.',
+        launch_sub:       'З версією 1.9 ти проходиш три уроки вже в перший день, запрошуєш друзів прямо із застосунку і святкуєш свою серію карткою, якою можна поділитися. BrainBites залишається безкоштовним – завдяки рекламі.',
         launch_cta:       'Завантажити в App Store',
         launch_meta:      'Безкоштовно · iPhone &amp; iPad · iOS 17+',
         lps_day:          'Урок дня',
@@ -1720,7 +1648,7 @@
         lps_2_label:      '🧠 Знання про ШІ',
         lps_2_text:       'Що таке RAG — просто пояснено',
         lps_streak:       'Серія 5 днів',
-        nav_pricing:      'Плани',
+        nav_pricing:      'Почати',
         nav_cta:          'Завантажити',
         hero_badge:       'Вже доступно в App Store',
         hero_h1_a:        'Стань розумнішим —',
@@ -1735,8 +1663,8 @@
         new_sub:          'Версія 1.8 обʼєднує твій прогрес на iPhone і iPad і робить щоденний урок надійнішим.',
         new_1_title:      'Один прогрес на iPhone і iPad',
         new_1_text:       'З тим самим Apple ID ти продовжуєш на iPhone і iPad з того місця, де зупинився, – без акаунта й без входу. Уроки, XP і серія обʼєднуються один раз.',
-        new_2_title:      'Premium на кожному пристрої',
-        new_2_text:       'Твій Premium діє на iPhone і iPad. Якщо перевірка з App Store колись зависне, спробуй ще раз одним дотиком.',
+        new_2_title:      'Твої покупки на кожному пристрої',
+        new_2_text:       'Те, що ти купив в App Store, діє на iPhone і iPad. Якщо перевірка колись зависне, спробуй ще раз одним дотиком.',
         new_3_title:      'Твій день, твій час',
         new_3_text:       'Новий урок дня приходить за твоїм місцевим часом. Число на значку застосунку зʼявляється лише тоді, коли ти ввімкнув нагадування.',
         new_4_title:      'Одразу до справи',
@@ -1745,7 +1673,6 @@
         new_5_text:       'На iPad BrainBites використовує весь екран: бічна панель ліворуч, вміст поруч – у книжковій і альбомній орієнтації.',
         new_6_title:      'Твоєю мовою, зручно для всіх',
         new_6_text:       'Усі тексти, зокрема сповіщення, зʼявляються твоєю мовою з правильними формами множини. Великий шрифт і VoiceOver підтримуються краще, також в онбордингу.',
-        new_note:         'Користувався BrainBites до версії 1.7? Карʼєра та Освіта залишаються для тебе безкоштовними до 9 грудня 2026 року.',
         prob_label:       'Чому BrainBites AI?',
         prob_headline:    'Світ змінюється швидше, ніж будь-коли.',
         prob_sub:         'ШІ трансформує кожну професію. Але між зустрічами, проектами та повсякденням немає часу на курси.',
@@ -1773,8 +1700,8 @@
         how_label:        'Як це працює',
         how_headline:     '4 кроки до щоденного навику.',
         how_sub:          'Від завантаження до першого інсайту — менше 3 хвилин.',
-        step_1_title:     'Обери свої напрямки',
-        step_1_text:      'При запуску ти обираєш, що тебе цікавить — ШІ, кар\'єра, продуктивність або лідерство.',
+        step_1_title:     'Обери свою тему',
+        step_1_text:      'При запуску ти обираєш, що тебе цікавить — практика ШІ, карʼєра, продуктивність, лідерство та інше. Змінити можна будь-коли.',
         step_2_title:     'Відкривай додаток щодня',
         step_2_text:      'Новий урок чекає на тебе — підібраний до твоїх цілей нашим ШІ.',
         step_3_title:     'Навчайся &amp; застосовуй',
@@ -1783,7 +1710,7 @@
         step_4_text:      'Через 30 днів у тебе 30 нових навиків. Через 90 днів ти — інша людина.',
         cat_label:        'Категорії',
         cat_headline:     'Що ти вивчаєш.',
-        cat_sub:          '10 категорій — три безкоштовно, сім із Premium. Загальні навики ШІ плюс чотири галузі (Освіта, Фінанси, Догляд, Роздрібна торгівля) з галузевим контентом.',
+        cat_sub:          '10 категорій — загальні навички ШІ плюс чотири галузі (Освіта, Фінанси, Догляд, Роздрібна торгівля) з контентом для твоєї роботи. Ти обираєш тему і змінюєш її, коли захочеш.',
         cat_1_title:      'Практика ШІ',
         cat_1_text:       'Писати промпти, використовувати ChatGPT для зустрічей, автоматизувати процеси.',
         cat_2_title:      'Знання про ШІ',
@@ -1804,56 +1731,44 @@
         cat_9_text:       'Для медсестер, фельдшерів, терапевтів — документація догляду, передача зміни, складні розмови з родинами.',
         cat_10_title:     'Роздрібна торгівля',
         cat_10_text:      'Для керівників магазинів, операторів онлайн-магазинів, маркетингу — описи товарів, підтримка клієнтів, соцмережі.',
-        premium_badge:    'Premium',
         roadmap_label:    'Постійний розвиток',
         roadmap_title:    'Додаток, що росте з тобою.',
         roadmap_sub:      'Ми регулярно випускаємо оновлення — на основі відгуків користувачів, інновацій Apple-платформ, нових можливостей ШІ. Що вже зроблено і що далі:',
         roadmap_done_tag: 'Вже випущено',
-        roadmap_done_title: 'v1.6 + v1.7',
-        rm_done_1:        'Безкоштовний щоденний урок із Практики ШІ, Знань про ШІ та Продуктивності',
-        rm_done_2:        'Premium: до 3 уроків на день, також у вихідні',
-        rm_done_3:        'Нова сторінка Premium із пропозиціями з App Store і пробним періодом для річної підписки',
-        rm_done_4:        'Бонусний урок із Premium-категорії першого дня',
-        rm_done_5:        'Контрастніші кнопки, великий шрифт і VoiceOver на сторінці Premium і в картках уроків',
-        rm_done_6:        'Нативний застосунок для iPad з боковою панеллю',
-        rm_done_7:        'Картки серії для поширення і повтор квізу з історії',
-        rm_done_8:        'Три галузеві категорії: Освіта, Догляд, Роздрібна торгівля',
+        roadmap_done_title: 'v1.7 + v1.8',
+        rm_done_1:        'Один прогрес на iPhone і iPad – з твоїм Apple ID, без акаунта',
+        rm_done_2:        'Новий урок дня за твоїм місцевим часом',
+        rm_done_3:        'Нативний застосунок для iPad з боковою панеллю, у книжковій і альбомній орієнтації',
+        rm_done_4:        'Квіз, у якому правильна відповідь змінює місце',
+        rm_done_5:        'Усі тексти й сповіщення твоєю мовою, зручніше з великим шрифтом і VoiceOver',
+        rm_done_6:        'Картки серії для поширення і повтор квізу з історії',
+        rm_done_7:        'Три галузеві категорії: Освіта, Догляд, Роздрібна торгівля',
         roadmap_next_tag: 'Далі',
-        roadmap_next_title: 'v1.7.1+',
-        rm_next_1:        'Віджет і онбординг повністю твоєю мовою',
-        rm_next_2:        'Онбординг в одну колонку при великому шрифті',
-        rm_next_3:        'Більше контрасту для всіх карток у застосунку',
-        rm_next_4:        'Зрозуміле повідомлення з кнопкою «Спробувати ще раз», якщо синхронізація покупки не вдалася',
-        rm_next_5:        'iPad: охайніша навігація в панелі деталей і більша кнопка Premium',
-        rm_next_6:        'PDF-сертифікати за здобуті значки навичок',
-        rm_next_7:        'Гарний попередній перегляд посилань у Facebook і LinkedIn',
+        roadmap_next_title: 'v1.9 і далі',
+        rm_next_1:        'Запрошуй друзів прямо із застосунку',
+        rm_next_2:        'Святкова картка для твоєї серії – щоб поділитися',
+        rm_next_3:        'Пояснення до кожного кроку легше знайти',
+        rm_next_4:        'Фільтр історії за категорією',
+        rm_next_5:        'Підтримка і пропозиції щодо покращення прямо із застосунку',
+        rm_next_6:        'Щоденне нагадування можна вимкнути в застосунку',
+        rm_next_7:        'PDF-сертифікати за здобуті значки навичок',
         roadmap_promise:  '<strong>BrainBites AI</strong> — це не завершений продукт, а той, що росте. Те, що ти отримуєш сьогодні — це міцний початок, і кожне оновлення робить додаток трохи кращим.',
         privacy_label:    'Конфіденційність',
         privacy_promise:  'Без акаунта. Без імені. <span class="accent">Без e-mail.</span>',
-        privacy_detail:   'Твій прогрес привʼязаний до псевдонімного ідентифікатора, а не до твого імені, – акаунт не потрібен. Через iCloud застосунок поєднує твої пристрої з тим самим Apple ID, не бачачи твого Apple ID чи e-mail. Покупки повністю обробляє Apple – ми не бачимо платіжних даних. <a href="/privacy/">Повна політика конфіденційності</a>.',
+        privacy_detail:   'Твій прогрес привʼязаний до псевдонімного ідентифікатора, а не до твого імені, – акаунт не потрібен. Через iCloud застосунок поєднує твої пристрої з тим самим Apple ID, не бачачи твого Apple ID чи e-mail. Покупки повністю обробляє Apple – ми не бачимо платіжних даних. Рекламу в застосунку показує Google AdMob; у ЄЕЗ, Великій Британії та Швейцарії застосунок спершу просить твою згоду. Власних ідентифікаторів про тебе ми Google не передаємо. <a href="/privacy/">Повна політика конфіденційності</a>.',
         modal_title:      'BrainBites AI прямо в App Store',
         modal_sub:        'Ти на iPhone. Натисни нижче і завантаж додаток за секунди — безкоштовно, без реєстрації.',
         modal_cta:        'Відкрити App Store',
         modal_dismiss:    'Продовжити читати на сайті',
-        price_label:      'Плани',
-        price_headline:   'Почни безкоштовно. Вчись більше з Premium.',
-        price_free_plan:  'Free',
-        price_free_period:'Назавжди безкоштовно',
-        price_free_1:     '1 урок щодня',
-        price_free_2:     'Практика ШІ, Знання про ШІ &amp; Продуктивність',
-        price_free_3:     'Квіз, серія &amp; 1 заморозка серії на місяць',
-        price_free_4:     '1 пояснення ШІ на день',
-        price_free_5:     'Історія останніх 3 уроків',
-        price_free_cta:   'Завантажити безкоштовно',
-        price_prem_plan:  'Premium',
-        price_prem_sub:   'Усі 10 категорій · до 3 уроків на день',
-        price_prem_1:     'До 3 уроків на день, також у вихідні',
-        price_prem_2:     'Усі 10 категорій',
-        price_prem_3:     'Необмежені пояснення ШІ',
-        price_prem_4:     'Історія останніх 50 уроків',
-        price_prem_5:     '3 заморозки серії на місяць &amp; подвійний XP',
-        price_prem_cta:   'Спробувати 1 місяць безкоштовно',
-        price_prem_note:  'Місячна або річна підписка · 1 місяць безкоштовно з річною · Ціни в App Store · Скасуй будь-коли · Оплата через Apple',
+        free_label:       'Почати',
+        free_headline:    'Завантаж безкоштовно. Починай одразу.',
+        free_1:           '3 уроки в перший день, далі по одному щодня',
+        free_2:           'Одна тема на вибір – змінюй будь-коли',
+        free_3:           'Спробуй завдання в ChatGPT одним дотиком',
+        free_4:           'Квіз, серія і до 5 пояснень від ШІ на день',
+        free_5:           'З рекламою: банер угорі в Історії та Прогресі, повноекранна реклама після уроку',
+        free_cta:         'Завантажити безкоштовно',
+        free_note:        'Інші можливості та ціни – у застосунку та в App Store.',
         dl_headline:      'Готовий? Починай сьогодні.',
         dl_sub:           'Завантажуй безкоштовно — перший урок вже чекає на тебе.',
         dl_note:          'Доступно для iPhone та iPad · iOS 17+',
@@ -1902,11 +1817,11 @@
       if (lang === 'en') {
         document.title = 'BrainBites AI — Learn AI in 5 minutes a day';
         document.querySelector('meta[name="description"]').setAttribute('content',
-          'A practical AI skill every day. LLM, RAG, prompts, career & more. For professionals who have no time for courses. Free on iPhone.');
+          'A practical AI skill every day. LLM, RAG, prompts, career & more. For professionals who have no time for courses. On iPhone and iPad.');
       } else if (lang === 'pt') {
         document.title = 'BrainBites AI — Aprenda IA em 5 minutos por dia';
         document.querySelector('meta[name="description"]').setAttribute('content',
-          'Uma habilidade prática de IA todos os dias. LLM, RAG, prompts, carreira e mais. Para profissionais sem tempo para cursos. Grátis no iPhone.');
+          'Uma habilidade prática de IA todos os dias. LLM, RAG, prompts, carreira e mais. Para profissionais sem tempo para cursos. Grátis para iPhone e iPad.');
       } else if (lang === 'uk') {
         document.title = 'BrainBites AI — Вивчай ШІ за 5 хвилин на день';
         document.querySelector('meta[name="description"]').setAttribute('content',
@@ -1914,7 +1829,7 @@
       } else {
         document.title = 'BrainBites AI — KI lernen in 5 Minuten täglich';
         document.querySelector('meta[name="description"]').setAttribute('content',
-          'Täglich eine praktische KI-Fähigkeit. LLM, RAG, Prompts, Karriere & mehr. Für Professionals, die keine Zeit für Kurse haben. Kostenlos auf dem iPhone.');
+          'Täglich eine praktische KI-Fähigkeit. LLM, RAG, Prompts, Karriere & mehr. Für Professionals, die keine Zeit für Kurse haben. Kostenlos für iPhone und iPad.');
       }
 
       // Update lang buttons
