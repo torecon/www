@@ -6,6 +6,13 @@
   <title>BrainBites AI — KI verstehen in 5 Minuten am Tag</title>
   <meta name="description" content="KI verstehen und im Job sofort anwenden: jeden Tag eine Lektion in 5 Minuten. LLM, RAG, Prompts, Karriere und mehr. Kostenlos für iPhone und iPad.">
 
+  <!-- Sprachfassungen (je Sprache eigene URL, Inhalt per i18n) -->
+  <link rel="alternate" hreflang="de" href="https://getbrainbites.ai/?lang=de">
+  <link rel="alternate" hreflang="en" href="https://getbrainbites.ai/?lang=en">
+  <link rel="alternate" hreflang="pt-BR" href="https://getbrainbites.ai/?lang=pt">
+  <link rel="alternate" hreflang="uk" href="https://getbrainbites.ai/?lang=uk">
+  <link rel="alternate" hreflang="x-default" href="https://getbrainbites.ai/">
+
   <!-- Favicon -->
   <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
   <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
@@ -1785,7 +1792,13 @@
       uk: { title: 'BrainBites AI — Зрозумій ШІ за 5 хвилин на день', description: 'Зрозумій ШІ й одразу застосовуй у роботі: щодня один урок за 5 хвилин. LLM, RAG, промпти, карʼєра та більше. Безкоштовно на iPhone і iPad.' },
     };
 
+    const SUPPORTED_LANGS = ['de', 'en', 'pt', 'uk'];
+    const HTML_LANG = { de: 'de', en: 'en', pt: 'pt-BR', uk: 'uk' };
+
     let currentLang = (() => {
+      // ?lang=xx (Sprachfassung, hreflang) gewinnt vor gespeicherter Wahl und Browser-Sprache
+      const p = new URLSearchParams(window.location.search).get('lang');
+      if (SUPPORTED_LANGS.includes(p)) return p;
       const stored = localStorage.getItem('bb_lang');
       if (stored) return stored;
       const lang = navigator.language;
@@ -1798,7 +1811,7 @@
     function applyLang(lang) {
       currentLang = lang;
       localStorage.setItem('bb_lang', lang);
-      document.documentElement.lang = lang;
+      document.documentElement.lang = HTML_LANG[lang] || lang;
 
       const t = translations[lang];
       document.querySelectorAll('[data-i18n]').forEach(el => {
@@ -1826,7 +1839,14 @@
     }
 
     document.querySelectorAll('.lang-btn').forEach(btn => {
-      btn.addEventListener('click', () => applyLang(btn.getAttribute('data-lang')));
+      btn.addEventListener('click', () => {
+        const lang = btn.getAttribute('data-lang');
+        applyLang(lang);
+        // Adresse zeigt die gewählte Sprachfassung (teilbar, passt zu hreflang)
+        const url = new URL(window.location.href);
+        url.searchParams.set('lang', lang);
+        history.replaceState(null, '', url.pathname + url.search + url.hash);
+      });
     });
 
     // Init
