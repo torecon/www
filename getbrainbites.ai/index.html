@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>BrainBites AI — KI lernen in 5 Minuten täglich</title>
-  <meta name="description" content="Täglich eine praktische KI-Fähigkeit. LLM, RAG, Prompts, Karriere & mehr. Für Professionals, die keine Zeit für Kurse haben. Kostenlos für iPhone und iPad.">
+  <title>BrainBites AI — KI verstehen in 5 Minuten am Tag</title>
+  <meta name="description" content="KI verstehen und im Job sofort anwenden: jeden Tag eine Lektion in 5 Minuten. LLM, RAG, Prompts, Karriere und mehr. Kostenlos für iPhone und iPad.">
 
   <!-- Favicon -->
   <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
@@ -14,8 +14,8 @@
   <meta name="apple-itunes-app" content="app-id=6761427126">
 
   <!-- Open Graph -->
-  <meta property="og:title" content="BrainBites AI — KI lernen in 5 Minuten täglich">
-  <meta property="og:description" content="Täglich eine praktische KI-Fähigkeit für Professionals. Kostenlos für iPhone und iPad.">
+  <meta property="og:title" content="BrainBites AI — KI verstehen in 5 Minuten am Tag">
+  <meta property="og:description" content="KI verstehen und im Job sofort anwenden: jeden Tag eine Lektion in 5 Minuten. LLM, RAG, Prompts, Karriere und mehr. Kostenlos für iPhone und iPad.">
   <meta property="og:url" content="https://getbrainbites.ai">
   <meta property="og:type" content="website">
   <meta property="og:image" content="https://getbrainbites.ai/logo.png">
@@ -1777,6 +1777,14 @@
       }
     };
 
+    // ── Seitentitel + Beschreibung je Sprache (L-1) ──────────────────────────
+    const PAGE_META = {
+      de: { title: 'BrainBites AI — KI verstehen in 5 Minuten am Tag', description: 'KI verstehen und im Job sofort anwenden: jeden Tag eine Lektion in 5 Minuten. LLM, RAG, Prompts, Karriere und mehr. Kostenlos für iPhone und iPad.' },
+      en: { title: 'BrainBites AI — Understand AI in 5 minutes a day', description: 'Understand AI and put it to work right away: one lesson a day in 5 minutes. LLMs, RAG, prompts, career and more. At no cost on iPhone and iPad.' },
+      pt: { title: 'BrainBites AI — Entenda a IA em 5 minutos por dia', description: 'Entenda a IA e use no trabalho na hora: uma lição por dia em 5 minutos. LLM, RAG, prompts, carreira e mais. Grátis para iPhone e iPad.' },
+      uk: { title: 'BrainBites AI — Зрозумій ШІ за 5 хвилин на день', description: 'Зрозумій ШІ й одразу застосовуй у роботі: щодня один урок за 5 хвилин. LLM, RAG, промпти, карʼєра та більше. Безкоштовно на iPhone і iPad.' },
+    };
+
     let currentLang = (() => {
       const stored = localStorage.getItem('bb_lang');
       if (stored) return stored;
@@ -1798,24 +1806,10 @@
         if (t[key] !== undefined) el.innerHTML = t[key];
       });
 
-      // Update page title & meta
-      if (lang === 'en') {
-        document.title = 'BrainBites AI — Learn AI in 5 minutes a day';
-        document.querySelector('meta[name="description"]').setAttribute('content',
-          'A practical AI skill every day. LLM, RAG, prompts, career & more. For professionals who have no time for courses. On iPhone and iPad.');
-      } else if (lang === 'pt') {
-        document.title = 'BrainBites AI — Aprenda IA em 5 minutos por dia';
-        document.querySelector('meta[name="description"]').setAttribute('content',
-          'Uma habilidade prática de IA todos os dias. LLM, RAG, prompts, carreira e mais. Para profissionais sem tempo para cursos. Grátis para iPhone e iPad.');
-      } else if (lang === 'uk') {
-        document.title = 'BrainBites AI — Вивчай ШІ за 5 хвилин на день';
-        document.querySelector('meta[name="description"]').setAttribute('content',
-          'Щодня практичний навик ШІ. LLM, RAG, промпти, кар\'єра та більше. Для профі без часу на курси. Безкоштовно на iPhone.');
-      } else {
-        document.title = 'BrainBites AI — KI lernen in 5 Minuten täglich';
-        document.querySelector('meta[name="description"]').setAttribute('content',
-          'Täglich eine praktische KI-Fähigkeit. LLM, RAG, Prompts, Karriere & mehr. Für Professionals, die keine Zeit für Kurse haben. Kostenlos für iPhone und iPad.');
-      }
+      // Update page title & meta (L-1)
+      const meta = PAGE_META[lang] || PAGE_META.de;
+      document.title = meta.title;
+      document.querySelector('meta[name="description"]').setAttribute('content', meta.description);
 
       // Update lang buttons
       document.querySelectorAll('.lang-btn').forEach(btn => {
