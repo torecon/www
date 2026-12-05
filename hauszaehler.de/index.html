@@ -3,10 +3,10 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>HausZähler – Strom, Gas, Wasser ablesen. Version 1.0 ist bei Apple in Prüfung.</title>
-  <meta name="description" content="HausZähler: Zählerstände für Strom, Gas, Wasser und Wärme in Sekunden erfasst. Kosten, Hochrechnung, Abschlag-Check, Verträge. Version 1.0 ist bei Apple in Prüfung.">
+  <title>HausZähler – Strom, Gas, Wasser ablesen. Im App Store für iPhone, iPad und Mac.</title>
+  <meta name="description" content="HausZähler: Zählerstände für Strom, Gas, Wasser und Wärme in Sekunden erfasst. Kosten, Hochrechnung, Abschlag-Check, Verträge. Im App Store für iPhone, iPad und Mac.">
 
-  <!-- Smart App Banner (apple-itunes-app, iOS-ID 6834782128) folgt mit der Live-Schaltung (landingpage-update Station 8). Vorher kein Store-Link. -->
+  <meta name="apple-itunes-app" content="app-id=6834782128">
 
   <link rel="icon" type="image/x-icon" href="/favicon.ico">
   <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
@@ -15,7 +15,7 @@
 
   <link rel="canonical" href="https://hauszaehler.de/">
   <meta property="og:title" content="HausZähler – Strom, Gas, Wasser ablesen">
-  <meta property="og:description" content="Mehr aus deinen Zählern. Bequemer. Schneller. Strom, Einspeisung, Gas, Wasser und Wärme. Version 1.0 ist bei Apple in Prüfung.">
+  <meta property="og:description" content="Mehr aus deinen Zählern. Bequemer. Schneller. Strom, Einspeisung, Gas, Wasser und Wärme. Im App Store für iPhone, iPad und Mac.">
   <meta property="og:url" content="https://hauszaehler.de/">
   <meta property="og:type" content="website">
   <meta property="og:image" content="https://hauszaehler.de/icon-512.png">
@@ -93,8 +93,6 @@
     .value { display: inline-flex; align-items: center; gap: 8px; padding: 9px 14px; border-radius: 12px; background: #fff; border: 1px solid var(--border); font-weight: 650; color: var(--ink); font-size: 15px; }
     .value i { width: 10px; height: 10px; border-radius: 3px; display: inline-block; }
     .hero-meta { font-size: 14px; color: var(--text-2); }
-    .soon-pill { display: inline-flex; align-items: center; gap: 10px; padding: 10px 16px; border-radius: 999px; background: var(--bg-alt); border: 1px dashed rgba(27,42,58,0.35); color: var(--ink); font-weight: 650; font-size: 16px; margin-bottom: 14px; }
-    .soon-pill svg { flex: none; }
 
     /* Mock phones (neutrale Illustration) */
     .mock-wrap { display: flex; justify-content: center; gap: 18px; position: relative; }
@@ -197,7 +195,33 @@
     .final { background: var(--ink); color: #fff; text-align: center; padding: 88px 0; }
     .final h2 { color: #fff; margin-bottom: 14px; }
     .final p { color: rgba(255,255,255,0.82); max-width: 620px; margin: 0 auto 26px; font-size: 18px; }
-    .final .soon-pill { background: transparent; color: #fff; border-color: rgba(255,255,255,0.5); }
+    .store-row { display: flex; flex-wrap: wrap; align-items: center; gap: 12px; margin-bottom: 14px; }
+    .final .store-row { justify-content: center; }
+    .appstore-badge { display: inline-block; border-radius: 8px; transition: transform .15s ease; }
+    .appstore-badge:hover { transform: translateY(-2px); }
+    .appstore-badge svg { height: 52px; width: auto; display: block; }
+    .appstore-badge:focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; }
+    .final .appstore-badge:focus-visible { outline-color: #fff; }
+    .launch-banner a { color: #fff; font-weight: 700; text-decoration: underline; text-underline-offset: 3px; }
+
+    /* iPhone-Modal + Mac-Hinweis (App-Store-Routing B/C) */
+    .ios-modal { position: fixed; inset: 0; z-index: 9999; display: none; align-items: flex-end; justify-content: center; background: rgba(0,0,0,0.55); }
+    .ios-modal.show { display: flex; }
+    .ios-modal-card { background: #fff; border-radius: 24px 24px 0 0; padding: 28px 24px 36px; width: 100%; max-width: 480px; box-shadow: 0 -10px 40px rgba(0,0,0,0.25); }
+    .ios-modal-handle { width: 36px; height: 5px; background: rgba(0,0,0,0.15); border-radius: 999px; margin: 0 auto 18px; }
+    .ios-modal-icon { display: block; width: 80px; height: 80px; border-radius: 18px; margin: 0 auto 16px; }
+    .ios-modal h2 { text-align: center; font-size: 22px; margin-bottom: 8px; color: var(--text); }
+    .ios-modal p { text-align: center; font-size: 15px; color: var(--text-2); margin-bottom: 22px; }
+    .ios-modal-cta { display: block; background: var(--ink); color: #fff; text-align: center; padding: 16px 24px; border-radius: 14px; font-size: 16px; font-weight: 700; text-decoration: none; }
+    .ios-modal-secondary { display: block; width: 100%; background: transparent; color: var(--text-2); border: 0; padding: 14px; margin-top: 6px; font: 500 14px/1.2 var(--font); cursor: pointer; }
+    .mac-banner { position: fixed; right: 24px; bottom: 24px; z-index: 9998; display: none; width: 340px; max-width: calc(100vw - 48px); background: #fff; border: 1px solid var(--border); border-radius: 16px; box-shadow: 0 12px 40px rgba(0,0,0,0.18); padding: 18px; }
+    .mac-banner.show { display: block; }
+    .mac-banner-row { display: flex; align-items: center; gap: 14px; margin-bottom: 14px; padding-right: 24px; }
+    .mac-banner-row img { width: 56px; height: 56px; border-radius: 12px; flex: none; }
+    .mac-banner-title { font-size: 15px; font-weight: 700; color: var(--text); }
+    .mac-banner-sub { font-size: 13px; color: var(--text-2); }
+    .mac-banner-cta { display: block; text-align: center; background: var(--ink); color: #fff; border-radius: 10px; padding: 11px 16px; font-weight: 700; font-size: 14px; text-decoration: none; }
+    .mac-banner-close { position: absolute; top: 10px; right: 10px; width: 32px; height: 32px; border: 0; border-radius: 50%; background: transparent; color: var(--text-2); font-size: 20px; line-height: 1; cursor: pointer; }
     .final .final-mail { font-size: 15px; color: rgba(255,255,255,0.82); }
     .final .final-mail a { color: #fff; }
 
@@ -271,13 +295,13 @@
 
   <main id="main">
   <!-- 1 Launch-Banner -->
-  <div class="launch-banner" role="note" data-i18n="lb_text"><strong>Version 1.0 ist bei Apple in Prüfung:</strong> Ablesen in Sekunden, Übersicht mit Abschlag-Check, Verträge mit Erinnerung vor dem Vertragsende.</div>
+  <div class="launch-banner" role="note" data-i18n="lb_text"><strong>Version 1.0 ist im App Store verfügbar:</strong> Ablesen in Sekunden, Übersicht mit Abschlag-Check, Verträge mit Erinnerung vor dem Vertragsende. <a class="appstore-link" href="https://apps.apple.com/app/hausz%C3%A4hler/id6834782128" target="_blank" rel="noopener">Im App Store laden</a></div>
 
   <!-- 2 Hero -->
   <section class="hero">
     <div class="container hero-grid">
       <div>
-        <div class="hero-badge"><span class="hero-badge-dot"></span><span data-i18n="hero_badge">Version 1.0 · bei Apple in Prüfung</span></div>
+        <div class="hero-badge"><span class="hero-badge-dot"></span><span data-i18n="hero_badge">Jetzt im App Store</span></div>
         <h1><span data-i18n="hero_h1_a">Mehr aus deinen Zählern.</span><br><span class="accent" data-i18n="hero_h1_b">Bequemer. Schneller.</span></h1>
         <p class="hero-sub" data-i18n="hero_sub">Stand eintippen, fertig: HausZähler erfasst Strom, Einspeisung, Gas, Wasser und Wärme in Sekunden, rechnet Verbrauch, Kosten und Hochrechnung und behält deine Verträge im Blick. Gemacht für jedermann.</p>
         <div class="values" aria-label="Unsere Werte" data-i18n-attr="aria-label:values_aria">
@@ -285,11 +309,17 @@
           <span class="value"><i style="background:var(--wasser)"></i><span data-i18n="val_exact">exakt</span></span>
           <span class="value"><i style="background:var(--waerme)"></i><span data-i18n="val_proof">nachweisbar</span></span>
         </div>
-        <div class="soon-pill">
-          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>
-          <span data-i18n="soon">Bei Apple in Prüfung</span>
+        <div class="store-row">
+        <a class="appstore-badge appstore-link" href="https://apps.apple.com/app/hausz%C3%A4hler/id6834782128" target="_blank" rel="noopener" aria-label="App Store">
+          <svg height="52" viewBox="0 0 135 40" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+            <rect width="135" height="40" rx="7" fill="#000"/>
+            <path d="M27.2 20.2c0-3.4 2.8-5 2.9-5.1-1.6-2.3-4-2.6-4.9-2.6-2.1-.2-4.1 1.2-5.1 1.2-1.1 0-2.7-1.2-4.4-1.2-2.3 0-4.4 1.3-5.5 3.4-2.4 4.1-.6 10.1 1.7 13.4 1.1 1.6 2.5 3.4 4.2 3.4 1.7-.1 2.3-1.1 4.3-1.1 2 0 2.6 1.1 4.4 1.1 1.8 0 3-1.6 4.1-3.2 1.3-1.8 1.8-3.6 1.9-3.7-.1-.1-3.6-1.4-3.6-5.6zM23.8 10.7c.9-1.1 1.5-2.6 1.3-4.1-1.3.1-2.9.9-3.8 2-.8.9-1.5 2.4-1.3 3.9 1.4.1 2.9-.7 3.8-1.8z" fill="#fff"/>
+            <text x="43" y="15" font-family="-apple-system,Helvetica,Arial" font-size="7" fill="rgba(255,255,255,0.75)" data-i18n="appstore_pre">Laden im</text>
+            <text x="43" y="27" font-family="-apple-system,Helvetica,Arial" font-size="13" font-weight="600" fill="#fff">App Store</text>
+          </svg>
+        </a>
         </div>
-        <p class="hero-meta" data-i18n="hero_meta">Für iPhone, iPad und Mac · Deutsch und Englisch</p>
+        <p class="hero-meta" data-i18n="hero_meta">Für iPhone, iPad und Mac · ab iOS 26, iPadOS 26 und macOS 26 · Deutsch und Englisch</p>
       </div>
 
       <div>
@@ -434,7 +464,7 @@
     </div>
   </section>
 
-  <!-- 6 Roadmap (vor dem Start: Version 1.0 + als nächstes) -->
+  <!-- 6 Roadmap (Version 1.0 im App Store + als nächstes) -->
   <section class="section" id="entwicklung">
     <div class="container">
       <span class="section-label" data-i18n="rm_label">Entwicklung</span>
@@ -442,7 +472,7 @@
       <div class="rm-grid">
         <div class="rm-card">
           <h3 data-i18n="rm_now_t">Version 1.0</h3>
-          <p class="rm-note" data-i18n="rm_now_n">Bei Apple in Prüfung</p>
+          <p class="rm-note" data-i18n="rm_now_n">Im App Store verfügbar</p>
           <ul>
             <li data-i18n="rm_now_1">Ablesen von Hand für Strom, Einspeisung, Gas, Wasser und Wärme, mit Plausibilitätsprüfung</li>
             <li data-i18n="rm_now_2">Verträge mit Kündigungstag und Erinnerung vor dem Vertragsende</li>
@@ -493,7 +523,7 @@
       <span class="section-label" data-i18n="faq_label">Häufige Fragen</span>
       <h2 class="section-headline" data-i18n="faq_title">Gut zu wissen.</h2>
       <div class="faq-list">
-        <details class="faq-item"><summary data-i18n="q1">Wann erscheint HausZähler?</summary><p data-i18n="a1">Version 1.0 ist bei Apple in Prüfung. Sobald Apple die App freigibt, findest du sie hier und im App Store.</p></details>
+        <details class="faq-item"><summary data-i18n="q1">Wo bekomme ich HausZähler?</summary><p data-i18n="a1">Im App Store, für iPhone und iPad ab iOS 26 bzw. iPadOS 26 und für den Mac ab macOS 26. <a class="appstore-link" href="https://apps.apple.com/app/hausz%C3%A4hler/id6834782128" target="_blank" rel="noopener">Zum App Store</a></p></details>
         <details class="faq-item"><summary data-i18n="q2">Welche Zähler kann ich erfassen?</summary><p data-i18n="a2">Strom (Bezug und Einspeisung, auch HT/NT und Zweirichtungszähler), Gas, Wasser und Wärme. Gas rechnet die App von m³ in kWh um.</p></details>
         <details class="faq-item"><summary data-i18n="q3">Brauche ich ein Konto?</summary><p data-i18n="a3">Nein. HausZähler kommt ohne Anmeldung und ohne Konto bei uns aus.</p></details>
         <details class="faq-item"><summary data-i18n="q4">Wo liegen meine Daten?</summary><p data-i18n="a4">Auf deinem Gerät und in deiner privaten iCloud. So sind deine Daten auf iPhone, iPad und Mac gleich. Wir haben keinen Zugriff darauf.</p></details>
@@ -508,10 +538,16 @@
   <section class="final" id="support">
     <div class="container">
       <h2 data-i18n="final_title">Ablesen war noch nie so einfach.</h2>
-      <p data-i18n="final_text">HausZähler für iPhone, iPad und Mac ist bei Apple in Prüfung. Simpel, exakt und nachweisbar.</p>
-      <div class="soon-pill">
-        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>
-        <span data-i18n="soon">Bei Apple in Prüfung</span>
+      <p data-i18n="final_text">HausZähler für iPhone, iPad und Mac ist im App Store verfügbar. Simpel, exakt und nachweisbar.</p>
+      <div class="store-row">
+      <a class="appstore-badge appstore-link" href="https://apps.apple.com/app/hausz%C3%A4hler/id6834782128" target="_blank" rel="noopener" aria-label="App Store">
+        <svg height="52" viewBox="0 0 135 40" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <rect width="135" height="40" rx="7" fill="#000"/>
+          <path d="M27.2 20.2c0-3.4 2.8-5 2.9-5.1-1.6-2.3-4-2.6-4.9-2.6-2.1-.2-4.1 1.2-5.1 1.2-1.1 0-2.7-1.2-4.4-1.2-2.3 0-4.4 1.3-5.5 3.4-2.4 4.1-.6 10.1 1.7 13.4 1.1 1.6 2.5 3.4 4.2 3.4 1.7-.1 2.3-1.1 4.3-1.1 2 0 2.6 1.1 4.4 1.1 1.8 0 3-1.6 4.1-3.2 1.3-1.8 1.8-3.6 1.9-3.7-.1-.1-3.6-1.4-3.6-5.6zM23.8 10.7c.9-1.1 1.5-2.6 1.3-4.1-1.3.1-2.9.9-3.8 2-.8.9-1.5 2.4-1.3 3.9 1.4.1 2.9-.7 3.8-1.8z" fill="#fff"/>
+          <text x="43" y="15" font-family="-apple-system,Helvetica,Arial" font-size="7" fill="rgba(255,255,255,0.75)" data-i18n="appstore_pre">Laden im</text>
+          <text x="43" y="27" font-family="-apple-system,Helvetica,Arial" font-size="13" font-weight="600" fill="#fff">App Store</text>
+        </svg>
+      </a>
       </div>
       <p class="final-mail" data-i18n="final_mail">Fragen? Schreib uns: <a href="mailto:support@hauszaehler.de">support@hauszaehler.de</a></p>
     </div>
@@ -537,6 +573,31 @@
       <p class="imprint-notice" data-i18n="imp_notice">Dieses Impressum gilt für die Website <strong>hauszaehler.de</strong> sowie für die App <strong>HausZähler</strong> (DE) bzw. <strong>MeterRoll</strong> (EN) von torecon – Thomas Reinke.</p>
     </div>
   </section>
+
+  <!-- iPhone-Modal (App-Store-Routing B) -->
+  <div class="ios-modal" id="iosModal" role="dialog" aria-modal="true" aria-labelledby="iosModalTitle">
+    <div class="ios-modal-card">
+      <div class="ios-modal-handle"></div>
+      <img class="ios-modal-icon" src="/icon-512.png" alt="" width="80" height="80">
+      <h2 id="iosModalTitle" data-i18n="modal_title">HausZähler direkt im App Store</h2>
+      <p data-i18n="modal_sub">Du bist auf einem iPhone. Tippe unten und lade die App in Sekunden, ohne Anmeldung.</p>
+      <a class="ios-modal-cta appstore-link" id="iosModalCta" href="https://apps.apple.com/app/hausz%C3%A4hler/id6834782128" data-i18n="modal_cta">Im App Store öffnen</a>
+      <button type="button" class="ios-modal-secondary" id="iosModalDismiss" data-i18n="modal_dismiss">Auf der Webseite weiterlesen</button>
+    </div>
+  </div>
+
+  <!-- Mac-Hinweis (App-Store-Routing C; Universal Purchase, gleiche App-ID im Mac App Store) -->
+  <div class="mac-banner" id="macBanner" role="dialog" aria-labelledby="macBannerTitle">
+    <button type="button" class="mac-banner-close" id="macBannerClose" aria-label="Schließen" data-i18n-attr="aria-label:mac_close">&times;</button>
+    <div class="mac-banner-row">
+      <img src="/icon-512.png" alt="" width="56" height="56">
+      <div>
+        <div class="mac-banner-title" id="macBannerTitle" data-i18n="mac_title">HausZähler für den Mac</div>
+        <div class="mac-banner-sub" data-i18n="mac_sub">Dieselbe App auf deinem Mac, abgeglichen über deine private iCloud.</div>
+      </div>
+    </div>
+    <a class="mac-banner-cta appstore-link" id="macBannerCta" href="https://apps.apple.com/app/hausz%C3%A4hler/id6834782128" target="_blank" rel="noopener" data-i18n="mac_cta">Im Mac App Store öffnen</a>
+  </div>
 
   <!-- Footer -->
   <footer class="site-footer">
@@ -565,22 +626,25 @@
   </footer>
 
   <script>
-    // Kein App-Store-Link vor der Freigabe. Live-Schaltung (Station 8): APP_STORE_URL = 'https://apps.apple.com/app/meterroll/id6834782128',
-    // Smart App Banner + iPhone-Modal nach landingpage-update ergänzen.
-    const APP_STORE_URL = null;
+    // App-Store-Link: eine App-ID (6834782128, Universal Purchase iPhone/iPad/Mac), Store-Name je Sprache.
+    // Einzige Stelle für den Link; alle .appstore-link-Anker werden in setLang() gesetzt.
+    const APP_STORE_URL = {
+      de: 'https://apps.apple.com/app/hausz%C3%A4hler/id6834782128',
+      en: 'https://apps.apple.com/app/meterroll/id6834782128'
+    };
 
     const translations = {
       de: {
-        doc_title: "HausZähler – Strom, Gas, Wasser ablesen. Version 1.0 ist bei Apple in Prüfung.",
-        doc_desc: "HausZähler: Zählerstände für Strom, Gas, Wasser und Wärme in Sekunden erfasst. Kosten, Hochrechnung, Abschlag-Check, Verträge. Version 1.0 ist bei Apple in Prüfung.",
+        doc_title: "HausZähler – Strom, Gas, Wasser ablesen. Im App Store für iPhone, iPad und Mac.",
+        doc_desc: "HausZähler: Zählerstände für Strom, Gas, Wasser und Wärme in Sekunden erfasst. Kosten, Hochrechnung, Abschlag-Check, Verträge. Im App Store für iPhone, iPad und Mac.",
         skip: "Zum Inhalt springen", nav_aria: "Hauptnavigation",
         brand: "HausZähler", nav_sub: "eine App von torecon",
         nav_features: "Funktionen", nav_privacy: "Datenschutz", nav_faq: "Hilfe",
-        hero_badge: "Version 1.0 · bei Apple in Prüfung",
+        hero_badge: "Jetzt im App Store",
         hero_h1_a: "Mehr aus deinen Zählern.", hero_h1_b: "Bequemer. Schneller.",
         hero_sub: "Stand eintippen, fertig: HausZähler erfasst Strom, Einspeisung, Gas, Wasser und Wärme in Sekunden, rechnet Verbrauch, Kosten und Hochrechnung und behält deine Verträge im Blick. Gemacht für jedermann.",
         values_aria: "Unsere Werte", val_simple: "simpel", val_exact: "exakt", val_proof: "nachweisbar",
-        soon: "Bei Apple in Prüfung", hero_meta: "Für iPhone, iPad und Mac · Deutsch und Englisch",
+        appstore_pre: "Laden im", hero_meta: "Für iPhone, iPad und Mac · ab iOS 26, iPadOS 26 und macOS 26 · Deutsch und Englisch",
         mock_aria: "Illustration: Ablesung eingeben und Übersicht in der App",
         m1_title: "Zähler ablesen", m1_vf: "Zählwerk wie am Zähler", m1_meter: "Zähler", m1_meter_v: "Strom · Bezug",
         m1_value: "Stand", m1_date: "Datum", m1_date_v: "heute, 08:14", m1_proof: "Herkunft", m1_proof_v: "von Hand", m1_btn: "Bestätigen",
@@ -614,7 +678,7 @@
         s2_t: "Stand eintippen", s2_d: "Gib den Stand so ein, wie er am Zählwerk steht. Die App prüft ihn sofort und warnt bei Auffälligkeiten.",
         s3_t: "Fertig", s3_d: "Die Ablesung ist gespeichert, mit Datum und Herkunft. Die Übersicht ist sofort aktuell.",
         rm_label: "Entwicklung", rm_title: "Was kommt.",
-        rm_now_t: "Version 1.0", rm_now_n: "Bei Apple in Prüfung",
+        rm_now_t: "Version 1.0", rm_now_n: "Im App Store verfügbar",
         rm_now_1: "Ablesen von Hand für Strom, Einspeisung, Gas, Wasser und Wärme, mit Plausibilitätsprüfung",
         rm_now_2: "Verträge mit Kündigungstag und Erinnerung vor dem Vertragsende",
         rm_now_3: "Übersicht mit Kosten, Hochrechnung und Abschlag-Check",
@@ -635,13 +699,13 @@
         pp_link: "Mehr dazu in der <a href=\"/privacy/\">Datenschutzerklärung</a>. Diese Website setzt keine Cookies und nutzt kein Tracking.",
         faq_label: "Häufige Fragen", faq_title: "Gut zu wissen.",
         faq_more: "Alle Fragen und Antworten in der Hilfe →", faq_more_sub: "Ablesen, Zählerwechsel, Abrechnung prüfen, Import und eigene CSV-Datei, Demo, iCloud, Premium und Datenschutz.",
-        q1: "Wann erscheint HausZähler?", a1: "Version 1.0 ist bei Apple in Prüfung. Sobald Apple die App freigibt, findest du sie hier und im App Store.",
+        q1: "Wo bekomme ich HausZähler?", a1: "Im App Store, für iPhone und iPad ab iOS 26 bzw. iPadOS 26 und für den Mac ab macOS 26. <a class=\"appstore-link\" href=\"https://apps.apple.com/app/hausz%C3%A4hler/id6834782128\" target=\"_blank\" rel=\"noopener\">Zum App Store</a>",
         q2: "Welche Zähler kann ich erfassen?", a2: "Strom (Bezug und Einspeisung, auch HT/NT und Zweirichtungszähler), Gas, Wasser und Wärme. Gas rechnet die App von m³ in kWh um.",
         q3: "Brauche ich ein Konto?", a3: "Nein. HausZähler kommt ohne Anmeldung und ohne Konto bei uns aus.",
         q4: "Wo liegen meine Daten?", a4: "Auf deinem Gerät und in deiner privaten iCloud. So sind deine Daten auf iPhone, iPad und Mac gleich. Wir haben keinen Zugriff darauf.",
         q9: "Was kostet HausZähler?", a9: "HausZähler ist kostenlos nutzbar, mit einer Ablesung pro Zähler und Monat. Premium als Monats- oder Jahresabo bringt unbegrenzte Ablesungen, PDF-Berichte zum Teilen und die Erinnerung vor dem Vertragsende. Das Jahresabo startet mit 3 Monaten gratis. Die Preise siehst du im App Store.",
         final_title: "Ablesen war noch nie so einfach.",
-        final_text: "HausZähler für iPhone, iPad und Mac ist bei Apple in Prüfung. Simpel, exakt und nachweisbar.",
+        final_text: "HausZähler für iPhone, iPad und Mac ist im App Store verfügbar. Simpel, exakt und nachweisbar.",
         final_mail: "Fragen? Schreib uns: <a href=\"mailto:support@hauszaehler.de\">support@hauszaehler.de</a>",
         imp_h: "Impressum", imp_provider: "Anbieter", imp_country: "Deutschland", imp_contact: "Kontakt",
         imp_register: "Handelsregister", imp_register_t: "Keine Eintragung im Handelsregister.",
@@ -649,23 +713,27 @@
         imp_resp: "Verantwortlich für den Inhalt (§ 18 Abs. 2 MStV)",
         imp_disc: "Haftung für Inhalte", imp_disc_t: "Die Inhalte dieser Website wurden mit größtmöglicher Sorgfalt erstellt. Für Richtigkeit, Vollständigkeit und Aktualität übernehmen wir keine Gewähr. Geplante Funktionen sind als solche gekennzeichnet und können sich ändern.",
         imp_notice: "Dieses Impressum gilt für die Website <strong>hauszaehler.de</strong> sowie für die App <strong>HausZähler</strong> (DE) bzw. <strong>MeterRoll</strong> (EN) von torecon – Thomas Reinke.",
-        lb_text: "<strong>Version 1.0 ist bei Apple in Prüfung:</strong> Ablesen in Sekunden, Übersicht mit Abschlag-Check, Verträge mit Erinnerung vor dem Vertragsende.",
+        lb_text: "<strong>Version 1.0 ist im App Store verfügbar:</strong> Ablesen in Sekunden, Übersicht mit Abschlag-Check, Verträge mit Erinnerung vor dem Vertragsende. <a class=\"appstore-link\" href=\"https://apps.apple.com/app/hausz%C3%A4hler/id6834782128\" target=\"_blank\" rel=\"noopener\">Im App Store laden</a>",
+        modal_title: "HausZähler direkt im App Store", modal_sub: "Du bist auf einem iPhone. Tippe unten und lade die App in Sekunden, ohne Anmeldung.",
+        modal_cta: "Im App Store öffnen", modal_dismiss: "Auf der Webseite weiterlesen",
+        mac_title: "HausZähler für den Mac", mac_sub: "Dieselbe App auf deinem Mac, abgeglichen über deine private iCloud.",
+        mac_cta: "Im Mac App Store öffnen", mac_close: "Schließen",
         rm_later_5: "Anbindung an PV-Anlagen und Home Assistant",
         rm_later_6: "Apple Watch",
         footer_brand: "eine App von torecon", footer_help: "Hilfe", footer_privacy: "Datenschutz", footer_terms: "Nutzungsbedingungen", footer_imprint: "Impressum",
         footer_apps: "Weitere Apps von torecon", footer_rights: "Alle Rechte vorbehalten."
       },
       en: {
-        doc_title: "MeterRoll – Electric, gas and water meters. Version 1.0 is in review at Apple.",
-        doc_desc: "MeterRoll: meter readings for electricity, gas, water and heat in seconds. Costs, forecast, instalment check, contracts. Version 1.0 is in review at Apple.",
+        doc_title: "MeterRoll – Electric, gas and water meters. On the App Store for iPhone, iPad and Mac.",
+        doc_desc: "MeterRoll: meter readings for electricity, gas, water and heat in seconds. Costs, forecast, instalment check, contracts. On the App Store for iPhone, iPad and Mac.",
         skip: "Skip to content", nav_aria: "Main navigation",
         brand: "MeterRoll", nav_sub: "an app by torecon",
         nav_features: "Features", nav_privacy: "Privacy", nav_faq: "Help",
-        hero_badge: "Version 1.0 · in review at Apple",
+        hero_badge: "Now on the App Store",
         hero_h1_a: "More from your meters.", hero_h1_b: "Easier. Faster.",
         hero_sub: "Type in the reading, done: MeterRoll tracks electricity, solar feed-in, gas, water and heat in seconds, works out consumption, costs and a full-year forecast and keeps your contracts in view. Made for everyone.",
         values_aria: "Our values", val_simple: "simple", val_exact: "exact", val_proof: "verifiable",
-        soon: "In review at Apple", hero_meta: "For iPhone, iPad and Mac · English and German",
+        appstore_pre: "Download on the", hero_meta: "For iPhone, iPad and Mac · iOS 26, iPadOS 26 and macOS 26 or later · English and German",
         mock_aria: "Illustration: entering a reading and the overview in the app",
         m1_title: "Read meter", m1_vf: "Digits just like on your meter", m1_meter: "Meter", m1_meter_v: "Electricity · import",
         m1_value: "Reading", m1_date: "Date", m1_date_v: "today, 8:14 AM", m1_proof: "Source", m1_proof_v: "Manual", m1_btn: "Confirm",
@@ -699,7 +767,7 @@
         s2_t: "Type the reading", s2_d: "Enter the reading exactly as the meter shows it. The app checks it right away and warns you if something looks off.",
         s3_t: "Done", s3_d: "The reading is saved with date and source. Your overview is up to date immediately.",
         rm_label: "Development", rm_title: "What is coming.",
-        rm_now_t: "Version 1.0", rm_now_n: "In review at Apple",
+        rm_now_t: "Version 1.0", rm_now_n: "Available on the App Store",
         rm_now_1: "Manual readings for electricity, solar feed-in, gas, water and heat, with plausibility check",
         rm_now_2: "Contracts with last day to cancel and a reminder before they end",
         rm_now_3: "Overview with costs, forecast and instalment check",
@@ -720,13 +788,13 @@
         pp_link: "More in our <a href=\"/privacy/\">privacy policy</a>. This website sets no cookies and uses no tracking.",
         faq_label: "Frequently asked questions", faq_title: "Good to know.",
         faq_more: "All questions and answers in Help →", faq_more_sub: "Readings, meter replacement, bill check, import and your own CSV file, demo, iCloud, Premium and privacy.",
-        q1: "When will MeterRoll be available?", a1: "Version 1.0 is in review at Apple. As soon as Apple approves the app, you will find it here and on the App Store.",
+        q1: "Where do I get MeterRoll?", a1: "On the App Store, for iPhone and iPad with iOS 26 or iPadOS 26 or later and for Mac with macOS 26 or later. <a class=\"appstore-link\" href=\"https://apps.apple.com/app/meterroll/id6834782128\" target=\"_blank\" rel=\"noopener\">Go to the App Store</a>",
         q2: "Which meters can I track?", a2: "Electricity (import and solar feed-in, including dual-rate and bidirectional meters), gas, water and heat. The app converts gas from m³ to kWh.",
         q3: "Do I need an account?", a3: "No. MeterRoll works without sign-up and without an account with us.",
         q4: "Where is my data stored?", a4: "On your device and in your private iCloud, so your data is the same on iPhone, iPad and Mac. We have no access to it.",
         q9: "How much does MeterRoll cost?", a9: "MeterRoll is free to use, with one reading per meter per month. Premium, as a monthly or yearly subscription, adds unlimited readings, PDF reports to share and the reminder before your contract ends. The yearly subscription starts with 3 months free. You will see the prices on the App Store.",
         final_title: "Reading meters has never been this easy.",
-        final_text: "MeterRoll for iPhone, iPad and Mac is in review at Apple. Simple, exact and verifiable.",
+        final_text: "MeterRoll for iPhone, iPad and Mac is available on the App Store. Simple, exact and verifiable.",
         final_mail: "Questions? Write to us: <a href=\"mailto:support@hauszaehler.de\">support@hauszaehler.de</a>",
         imp_h: "Legal notice", imp_provider: "Provider", imp_country: "Germany", imp_contact: "Contact",
         imp_register: "Commercial register", imp_register_t: "Not entered in the commercial register.",
@@ -734,7 +802,11 @@
         imp_resp: "Responsible for content (§ 18 (2) MStV)",
         imp_disc: "Liability for content", imp_disc_t: "The content of this website has been prepared with the greatest care. We do not guarantee that it is correct, complete or up to date. Planned features are marked as such and may change.",
         imp_notice: "This legal notice applies to the website <strong>hauszaehler.de</strong> and to the app <strong>HausZähler</strong> (German) / <strong>MeterRoll</strong> (English) by torecon – Thomas Reinke.",
-        lb_text: "<strong>Version 1.0 is in review at Apple:</strong> readings in seconds, an overview with instalment check, contracts with a reminder before they end.",
+        lb_text: "<strong>Version 1.0 is available on the App Store:</strong> readings in seconds, an overview with instalment check, contracts with a reminder before they end. <a class=\"appstore-link\" href=\"https://apps.apple.com/app/meterroll/id6834782128\" target=\"_blank\" rel=\"noopener\">Get it on the App Store</a>",
+        modal_title: "MeterRoll on the App Store", modal_sub: "You are on an iPhone. Tap below and get the app in seconds, no sign-up needed.",
+        modal_cta: "Open in the App Store", modal_dismiss: "Keep reading on the website",
+        mac_title: "MeterRoll for Mac", mac_sub: "The same app on your Mac, kept in sync through your private iCloud.",
+        mac_cta: "Open in the Mac App Store", mac_close: "Close",
         rm_later_5: "Connection to solar systems and Home Assistant",
         rm_later_6: "Apple Watch",
         footer_brand: "an app by torecon", footer_help: "Help", footer_privacy: "Privacy", footer_terms: "Terms of Use", footer_imprint: "Legal notice",
@@ -755,6 +827,7 @@
         const parts = el.dataset.i18nAttr.split(':');
         if (dict[parts[1]] !== undefined) el.setAttribute(parts[0], dict[parts[1]]);
       });
+      document.querySelectorAll('.appstore-link').forEach(function (a) { a.href = APP_STORE_URL[lang]; });
       document.title = dict.doc_title;
       const md = document.querySelector('meta[name="description"]');
       if (md) md.setAttribute('content', dict.doc_desc);
@@ -776,6 +849,33 @@
       }
       setLang(initial);
       document.querySelectorAll('.footer-year').forEach(function (el) { el.textContent = new Date().getFullYear(); });
+    })();
+
+    // App-Store-Routing: iPhone → Modal (B), Mac → Hinweis (C), iPad → Smart App Banner, sonst nichts.
+    (function () {
+      const ua = navigator.userAgent || '';
+      const touch = navigator.maxTouchPoints || 0;
+      const isIPhone = /iPhone|iPod/i.test(ua);
+      const isIPad = /iPad/i.test(ua) || (/Macintosh/i.test(ua) && touch > 1);
+      const isMac = !isIPhone && !isIPad && /Macintosh/i.test(ua) && !('ontouchend' in document);
+      function seen(k) { try { return sessionStorage.getItem(k) === '1'; } catch (_) { return false; } }
+      function mark(k) { try { sessionStorage.setItem(k, '1'); } catch (_) {} }
+
+      if (isIPhone && !seen('hz_modal_dismissed')) {
+        const modal = document.getElementById('iosModal');
+        const close = function () { modal.classList.remove('show'); document.body.style.overflow = ''; mark('hz_modal_dismissed'); };
+        document.getElementById('iosModalDismiss').addEventListener('click', close);
+        modal.addEventListener('click', function (e) { if (e.target === modal) close(); });
+        document.getElementById('iosModalCta').addEventListener('click', function () { mark('hz_modal_dismissed'); });
+        document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && modal.classList.contains('show')) close(); });
+        setTimeout(function () { modal.classList.add('show'); document.body.style.overflow = 'hidden'; document.getElementById('iosModalCta').focus(); }, 1200);
+      } else if (isMac && !seen('hz_mac_modal_dismissed')) {
+        const banner = document.getElementById('macBanner');
+        const closeMac = function () { banner.classList.remove('show'); mark('hz_mac_modal_dismissed'); };
+        document.getElementById('macBannerClose').addEventListener('click', closeMac);
+        document.getElementById('macBannerCta').addEventListener('click', function () { mark('hz_mac_modal_dismissed'); });
+        setTimeout(function () { banner.classList.add('show'); }, 1200);
+      }
     })();
   </script>
 </body>
